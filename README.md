@@ -54,14 +54,9 @@ mortars, vehicles, boats, sights, supporting effects and their overrides. The
 former Core equipment changes are now here, retaining resource GUIDs. Shared
 ballistic tables remain here with their ammunition.
 
-Units depends on Core and Lobby Dev, its equipment providers, and GC's selected
-shared gameplay baseline (including Adult Mortars and GC Suppression). Core
-selects the official ACE All in One Dev bundle and CSI; all ACE Dev modules,
-including ACE Core and Medical Core, are inherited through that single selection. Units does not depend
-on the GC Workshop collection or custom terrain packs. Legacy TILW crew
-configurations still require TilW explicitly; this does not add that dependency
-to GC Lobby or Core. Update Core, Units and Missions Dev together after the split.
-
-GC Workshop loads the complete collection; it is not a dependency of this addon.
-This is still a shared package: loading Units loads its declared equipment library,
-not just the particular equipment placed in a mission.
+Units declares the base game, Core Dev and Lobby Dev. GC Workshop makes the
+full equipment library available for authoring. A mission using a Units
+prefab includes Units and the equipment providers required by that prefab in
+its launch list. Preserve the prefab GUID when editing a shared loadout and
+refresh the requirements of missions that use it. Configure always-on gameplay
+mods such as suppression and mortars in the server baseline or GC Core.
