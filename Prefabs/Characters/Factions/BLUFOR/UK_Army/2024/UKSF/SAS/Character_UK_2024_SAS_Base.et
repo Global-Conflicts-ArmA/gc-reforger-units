@@ -79,14 +79,13 @@ SCR_ChimeraCharacter : "{542CBB6908CA71D8}Prefabs/Characters/Factions/BLUFOR/UK_
      TargetStorage "Jacket/Crye_GB4_Shirt_MC.et"
      TargetPurpose 64
      PrefabsToSpawn {
-      "{3C97AA20BEF108BD}Prefabs/Items/Equipment/Accessories/Patches/TRF_DZ/ParaWings_Subdued.et" "{91C15614267F3ED6}Prefabs/Items/Equipment/Accessories/Patches/Morale/Morale_UnionJack_Brown.et"
+      "{E70D7D7C92797E18}Prefabs/Items/Equipment/Accessories/Patches/Morale/Patch_UnionJack_Brown.et"
      }
     }
     ItemsInitConfigurationItem "{6579089C8AA04BA2}" {
      TargetStorage "ArmoredVest/Vest_Crye_CPC_Plain.et"
      TargetPurpose 64
      PrefabsToSpawn {
-      "{A104CB651D8FCCCA}Prefabs/Items/Equipment/Accessories/Patches/TRF_DZ/TRF_22SAS_A_Sqn.et"
      }
     }
    }

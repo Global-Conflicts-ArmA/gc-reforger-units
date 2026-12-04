@@ -22,7 +22,7 @@ SCR_ChimeraCharacter : "{0AED20D4643D4223}Prefabs/Characters/Factions/OPFOR/GC_I
      Prefab "{ED5574EA7F63B457}Prefabs/Characters/Vests/Vest_Type56/Vest_Type56.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{0B75FB9C3FB74ADF}Prefabs/Characters/Handwear/Gloves_511_Competition/Gloves_511_Comp_Green.et"
+     Prefab "{7122DDBD5520521F}Prefabs/Characters/Handwear/Gloves_511_Competition/Gloves_511_Competition_Green.et"
     }
    }
   }

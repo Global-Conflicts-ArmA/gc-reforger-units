@@ -20,7 +20,7 @@ GameEntity : "{FB9553B3999131F0}Prefabs/Characters/HeadGear/Helmet_OPSCORE/Helme
      Prefab "{4C5535098D6DAC7C}Prefabs/Items/Equipment/Nightvision/Vlite/vlite.et"
     }
     RHS_LoadoutSlotInfo RightVelcro {
-     Prefab "{91C15614267F3ED6}Prefabs/Items/Equipment/Accessories/Patches/Morale/Morale_UnionJack_Brown.et"
+     Prefab "{E70D7D7C92797E18}Prefabs/Items/Equipment/Accessories/Patches/Morale/Patch_UnionJack_Brown.et"
     }
    }
   }

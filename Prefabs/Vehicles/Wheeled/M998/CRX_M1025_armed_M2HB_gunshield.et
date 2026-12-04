@@ -17,7 +17,7 @@ Vehicle : "{3EA6F47D95867114}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB.et" 
   SlotManagerComponent "{55BCE45E438E4CFF}" {
    Slots {
     RegisteringComponentSlotInfo Tailgate {
-     Prefab "{2C06C17678E6FD7A}Prefabs/Vehicles/Wheeled/M998/VehParts/M998_tailgate_D_2004.et"
+     Prefab "{DB254D53094A048F}Prefabs/Vehicles/Wheeled/M998/VehParts/M998_tailgate.et"
     }
     RegisteringComponentSlotInfo Roof {
      Prefab "{40410842456C4C6F}Prefabs/Vehicles/Wheeled/M998/VehParts/CRX_M1025_roof_M2HB_gunshield.et"

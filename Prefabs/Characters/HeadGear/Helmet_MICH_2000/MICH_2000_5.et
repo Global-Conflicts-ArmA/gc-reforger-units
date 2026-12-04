@@ -7,7 +7,7 @@ GameEntity : "{11B2F0B0EF04A033}Prefabs/Characters/HeadGear/Helmet_MICH_ACH/Helm
      Prefab "{712F76DA44136525}Prefabs/Characters/Eyewear/npp_kondor/Eyewear_npp_kondor_olive.et"
     }
     RHS_LoadoutSlotInfo Masks {
-     Prefab "{E1BB076DC948B7A5}Prefabs/Characters/HeadGear/Masks/Masks_Keela_Snood/Masks_Keela_Snood_GRY.et"
+     Prefab "{9D8D6972A75396B2}Prefabs/Characters/HeadGear/Balaclavas/LShZ_Balaclava/Balaclava_frog_gray.et"
     }
     RHS_LoadoutSlotInfo Headset {
      Prefab "{63F1353AF0D18504}Prefabs/Characters/HeadGear/Headphones_Sordin_Liberator/Headphones_Sordin_black.et"

@@ -47,7 +47,6 @@ SCR_ChimeraCharacter : "{BE42B6E6DE18536B}Prefabs/Characters/Factions/BLUFOR/UK_
      TargetStorage "ArmoredVest/Vest_Virtus_STV_Rifleman_03.et"
      TargetPurpose 64
      PrefabsToSpawn {
-      "{D1B8043642E0A739}Prefabs/Items/Equipment/Accessories/Patches/Zap/Zap_Tape_SM6012.et"
      }
     }
     ItemsInitConfigurationItem "{6574ECCCF768DDA2}" {

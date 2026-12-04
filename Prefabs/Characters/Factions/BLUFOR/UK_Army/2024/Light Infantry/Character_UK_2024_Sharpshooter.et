@@ -41,7 +41,6 @@ SCR_ChimeraCharacter : "{BE42B6E6DE18536B}Prefabs/Characters/Factions/BLUFOR/UK_
      TargetStorage "ArmoredVest/Vest_Virtus_STV_Sharpshooter_01.et"
      TargetPurpose 64
      PrefabsToSpawn {
-      "{23F9C47F74E9A9B3}Prefabs/Items/Equipment/Accessories/Patches/Zap/Zap_Tape_BR6023.et"
      }
     }
     ItemsInitConfigurationItem "{6584AD1C4C781916}" {

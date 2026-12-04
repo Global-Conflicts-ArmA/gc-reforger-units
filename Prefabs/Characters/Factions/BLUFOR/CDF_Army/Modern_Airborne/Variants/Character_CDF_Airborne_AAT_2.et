@@ -35,7 +35,7 @@ SCR_ChimeraCharacter : "{9275A3F9875F9498}Prefabs/Characters/Factions/BLUFOR/CDF
      Prefab "{7E2DB938F7348CDC}Prefabs/Characters/Vests/Vest_AVS/Variants/Vest_AVS_okinawa_Coy_6x9_2.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{90F453860CFEE78D}Prefabs/Characters/Handwear/Gloves_511_Competition/Gloves_511_Comp_MC.et"
+     Prefab "{AF7F61D44DEAE92A}Prefabs/Characters/Handwear/Gloves_Mechanix_MPact/Gloves_Mechanix_MPact_MC.et"
     }
     LoadoutSlotInfo Face {
      Prefab "{01F22587CAF3C10C}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_MC.et"
