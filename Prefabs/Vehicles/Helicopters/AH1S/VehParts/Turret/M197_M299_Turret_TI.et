@@ -22,7 +22,7 @@ Turret : "{73BC3BBE9B36EF4D}Prefabs/Vehicles/Helicopters/AH1S/VehParts/Turret/M1
       Offset 0 0 1.6406
      }
      m_sReticleTexture "{C0E59C8A9C8152FC}UI/Textures/Sights/AH1S/AH1_Gunner_Optic.edds"
-     m_sReticleGlowTexture "{E2A1B7A65E2448F6}UI/Textures/Sights/AH1S/AH1_Gunner_Optic_Glow.edds"
+     m_sReticleGlowTexture "{350DB0CF833BB7A9}UI/Textures/Vision/Sights/AH1S/WCS_AH1S_CrossGunner.edds"
      m_bHasIllumination 1
      m_ReticleOutlineColor 0.807 0.807 0.807 1
      m_cReticleTextureIllumination 0.88 0.423 0.031 1

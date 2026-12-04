@@ -26,7 +26,7 @@ SCR_ChimeraCharacter : "{542CBB6908CA71D8}Prefabs/Characters/Factions/BLUFOR/UK_
      Prefab "{DD49E30B082C98CB}Prefabs/Characters/Uniforms/PCU_5lvl_Jacket/Jacket_PCU_5lvl_Base.et"
     }
     LoadoutSlotInfo ArmoredVest {
-     Prefab "{28A81BA1BCCED69B}Prefabs/Characters/Vests/Body_Armour/Vest_Crye_CPC/Variants/Vest_Crye_CPC_Plain.et"
+     Prefab "{90672FE98FDA3991}Prefabs/Characters/Vests/Vest_AACPC/Vest_AACPC_MC.et"
     }
     LoadoutSlotInfo Pants {
      Prefab "{6170F376E4C8D3B9}Prefabs/Characters/Uniforms/Crye/Crye_G4/Crye_G4_Combat_Pants_MC.et"
@@ -66,7 +66,7 @@ SCR_ChimeraCharacter : "{542CBB6908CA71D8}Prefabs/Characters/Factions/BLUFOR/UK_
      }
     }
     ItemsInitConfigurationItem "{6579089CF9721F78}" {
-     TargetStorage "ArmoredVest/Vest_Crye_CPC_Plain.et"
+     TargetStorage "ArmoredVest/Vest_AACPC_MC.et"
      TargetPurpose 64
      PrefabsToSpawn {
      }
