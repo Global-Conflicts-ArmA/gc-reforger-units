@@ -24,10 +24,10 @@ GameEntity : "{6DAD533F9E0CFE96}Prefabs/Characters/HeadGear/Hats/Baseball_Cap/Ha
     }
    }
    WornMaterialsOverride {
-    "{26E7D3AE9BD41BB5}Assets/Character/Clothing/HeadWear/Hats/Baseball_Cap/Data/Baseball_Cap_Tan.emat"
+    "{36608D2DC4303761}Assets/Characters/HeadGear/Hat/Data/Baseball_Cap_Tan.emat"
    }
    ItemMaterialsOverride {
-    "{26E7D3AE9BD41BB5}Assets/Character/Clothing/HeadWear/Hats/Baseball_Cap/Data/Baseball_Cap_Tan.emat"
+    "{36608D2DC4303761}Assets/Characters/HeadGear/Hat/Data/Baseball_Cap_Tan.emat"
    }
   }
  }
