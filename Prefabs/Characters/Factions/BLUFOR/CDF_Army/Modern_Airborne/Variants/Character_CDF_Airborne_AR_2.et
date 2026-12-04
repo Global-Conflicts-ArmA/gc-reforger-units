@@ -27,7 +27,7 @@ SCR_ChimeraCharacter : "{9275A3F9875F9498}Prefabs/Characters/Factions/BLUFOR/CDF
     LoadoutSlotInfo Pants {
     }
     LoadoutSlotInfo Boots {
-     Prefab "{2A5E973CEF2FE7D7}Prefabs/Characters/Footwear/AKU_Pilgrim/Boots_AKU_Pilgrim_Black.et"
+     Prefab "{61FB783FCC4AA8BA}Prefabs/Characters/Footwear/AKU_Pilgrim/Boots_AKU_Pilgrim_Brown.et"
     }
     LoadoutSlotInfo Back {
      Prefab "{48602F57998AB597}Prefabs/Items/Equipment/Backpacks/FILBE_Backpack.et"

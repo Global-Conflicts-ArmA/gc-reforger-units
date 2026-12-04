@@ -6,7 +6,7 @@ GenericEntity {
    Materials {
     MaterialAssignClass "{690CF50343A59B0B}" {
      SourceMaterial "rhs_cp_g3_pants"
-     AssignedMaterial "{CA24F4896773F83B}Assets/Characters/Pants/Pants_CP_G3/Data/rhs_cp_g3_pants_MC_BLK.emat"
+     AssignedMaterial "{78794C3CEA2A2CF7}Assets/Characters/Pants/Pants_CP_G3/Data/rhs_cp_g3_pants_tp1_MC_BLK.emat"
     }
    }
   }

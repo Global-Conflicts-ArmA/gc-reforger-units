@@ -25,7 +25,7 @@ SCR_ChimeraCharacter : "{293D4D5939CE9DEC}Prefabs/Characters/Factions/INDFOR/FIA
      Prefab "{ED5574EA7F63B457}Prefabs/Characters/Vests/Vest_Type56/Vest_Type56.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{6489361D3FDA0006}Prefabs/Characters/Handwear/Gloves_MOPP_US/Gloves_MOPP_US_RAS.et"
+     Prefab "{4F71E7468E78DDD2}Prefabs/Characters/Handwear/Gloves_Leather_01/Gloves_Leather_01.et"
     }
     LoadoutSlotInfo Eyes {
     }
