@@ -40,7 +40,7 @@ SCR_ChimeraCharacter : "{B889387E9A33D667}Prefabs/Characters/Factions/BLUFOR/RHS
     ItemsInitConfigurationItem "{661CB2242F206AA8}" {
      TargetStorage "Jacket/BDU_Raid_Blouse_DCU.et"
      PrefabsToSpawn {
-      "{A24DE35C68613393}Prefabs/Characters/HeadGear/Hat_Boonie_US_01/Hat_Boonie_US_3ColorDesert.et"
+      "{C20E4CBAD929D380}Prefabs/Characters/HeadGear/Boonie/Boonie 1/Boonie_DCU.et"
      }
     }
     ItemsInitConfigurationItem "{661C914C4CBCA45F}" {
