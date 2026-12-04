@@ -37,7 +37,7 @@ SCR_ChimeraCharacter : "{9275A3F9875F9498}Prefabs/Characters/Factions/BLUFOR/CDF
      Prefab "{8D4A4DF9111F0682}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Blk.et"
     }
     LoadoutSlotInfo Face {
-     Prefab "{DBFF84DD336E1065}Prefabs/Characters/HeadGear/Masks/Masks_Keela_Snood/Masks_Keela_Snood_GRN.et"
+     Prefab "{D693648384A61D89}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_RG.et"
     }
    }
   }

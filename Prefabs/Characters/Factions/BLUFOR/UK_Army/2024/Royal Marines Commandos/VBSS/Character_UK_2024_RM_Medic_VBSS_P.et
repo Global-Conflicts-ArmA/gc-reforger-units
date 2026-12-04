@@ -13,7 +13,7 @@ SCR_ChimeraCharacter : "{E64FC8181AF392B7}Prefabs/Characters/Factions/BLUFOR/UK_
      Prefab "{B37806DE9153CF6A}Prefabs/Characters/Uniforms/Crye/Crye_G4/Crye_G4_Combat_Pants_Black.et"
     }
     LoadoutSlotInfo Face {
-     Prefab "{BE4D29821A790604}Prefabs/Characters/HeadGear/Masks/Masks_Keela_Snood/Masks_Keela_Snood_TAN.et"
+     Prefab "{EBE19DDC0B1B23E1}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_CB.et"
     }
    }
   }

@@ -16,7 +16,7 @@ SCR_ChimeraCharacter : "{260C6D8D826FB41B}Prefabs/Characters/Factions/BLUFOR/UK_
      Prefab "{057E63449502EBCA}Prefabs/Characters/Footwear/Boots_Salomon/Footwear_Salomon.et"
     }
     LoadoutSlotInfo Face {
-     Prefab "{BE4D29821A790604}Prefabs/Characters/HeadGear/Masks/Masks_Keela_Snood/Masks_Keela_Snood_TAN.et"
+     Prefab "{EBE19DDC0B1B23E1}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_CB.et"
     }
    }
   }

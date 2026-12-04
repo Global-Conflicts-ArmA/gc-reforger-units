@@ -4,7 +4,7 @@ GameEntity : "{11B2F0B0EF04A033}Prefabs/Characters/HeadGear/Helmet_MICH_ACH/Helm
   BaseLoadoutClothComponent "{5112706CD4157AF8}" {
    Slots {
     RHS_LoadoutSlotInfo Masks {
-     Prefab "{DBFF84DD336E1065}Prefabs/Characters/HeadGear/Masks/Masks_Keela_Snood/Masks_Keela_Snood_GRN.et"
+     Prefab "{D693648384A61D89}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_RG.et"
     }
     RHS_LoadoutSlotInfo Headset {
      Prefab "{2162B5F1B9F5F6BB}Prefabs/Characters/HeadGear/Headphones_Sordin_Liberator/Headphones_Sordin_base.et"
