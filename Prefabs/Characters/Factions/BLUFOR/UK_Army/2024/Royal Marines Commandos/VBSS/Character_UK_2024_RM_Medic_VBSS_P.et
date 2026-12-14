@@ -54,11 +54,6 @@ SCR_ChimeraCharacter : "{E64FC8181AF392B7}Prefabs/Characters/Factions/BLUFOR/UK_
       "{E07CA7ABAB2DB7B1}Prefabs/Items/Equipment/Accessories/Patches/Morale/Patch_UnionJack_Black.et"
      }
     }
-    ItemsInitConfigurationItem "{65C2BC4EBE944CD3}" {
-     PrefabsToSpawn + {
-      "{632CAEF08C102091}Prefabs/Items/Medicine/Splint_01/GC_Splint_01_Base.et" "{632CAEF08C102091}Prefabs/Items/Medicine/Splint_01/GC_Splint_01_Base.et" "{632CAEF08C102091}Prefabs/Items/Medicine/Splint_01/GC_Splint_01_Base.et" "{632CAEF08C102091}Prefabs/Items/Medicine/Splint_01/GC_Splint_01_Base.et" "{632CAEF08C102091}Prefabs/Items/Medicine/Splint_01/GC_Splint_01_Base.et" "{632CAEF08C102091}Prefabs/Items/Medicine/Splint_01/GC_Splint_01_Base.et"
-     }
-    }
    }
   }
  }
