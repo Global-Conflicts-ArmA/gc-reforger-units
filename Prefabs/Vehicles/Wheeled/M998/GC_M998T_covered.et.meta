@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{AD1557D294604BF9}Prefabs/Vehicles/Wheeled/M998/M998_covered.et"
+ Name "{AD1557D294604BF9}Prefabs/Vehicles/Wheeled/M998/GC_M998T_covered.et"
  Configurations {
   EntityTemplateResourceClass PC {
   }

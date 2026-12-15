@@ -1,4 +1,4 @@
-Vehicle : "{9191594089B5ADFD}Prefabs/Vehicles/Wheeled/M1240A1_MATV/M1240A1_MATV_Turret_TOW_OD.et" {
+Vehicle : "{9191594089B5ADFD}Prefabs/Vehicles/Wheeled/M1240A1_MATV/TOW/M1240A1_MATV_Turret_TOW_OD.et" {
  ID "BBCBA43A9778AE21"
  components {
   MeshObject "{51DAA09FEFBFC0E7}" {

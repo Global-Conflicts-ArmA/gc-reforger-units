@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{972C42C5BEEECE65}Prefabs/Vehicles/Wheeled/M1240A1_MATV/M1240A1_MATV_Turret_MK19_D.et"
+ Name "{972C42C5BEEECE65}Prefabs/Vehicles/Wheeled/M1240A1_MATV/MK19/M1240A1_MATV_Turret_MK19_D.et"
  Configurations {
   EntityTemplateResourceClass PC {
   }
