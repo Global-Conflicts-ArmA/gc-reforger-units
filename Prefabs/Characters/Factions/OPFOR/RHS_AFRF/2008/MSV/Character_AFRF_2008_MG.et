@@ -9,7 +9,7 @@ SCR_ChimeraCharacter : "{95DBFD5308DBBB29}Prefabs/Characters/Factions/OPFOR/RHS_
    }
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
-   WeaponTemplate "{F4C33506D0E4F1F6}Prefabs/Weapons/MachineGuns/PKP_Pecheneg/MG_PKP_Pecheneg_TF.et"
+   WeaponTemplate "{9A217D590AB4F310}Prefabs/Weapons/MachineGuns/PKP/GC_PKP.et"
   }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {

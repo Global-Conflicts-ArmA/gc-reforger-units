@@ -1,0 +1,14 @@
+GenericEntity : "{9A217D590AB4F310}Prefabs/Weapons/MachineGuns/PKP/GC_PKP.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{B502E4DC8A9E835E}" {
+     AttachmentSlot InventoryStorageSlot optics {
+      Prefab "{ACDF49FACD0701A8}Prefabs/Weapons/Attachments/Optics/Optic_1P29/Optic_1P29.et"
+     }
+    }
+   }
+  }
+ }
+}
