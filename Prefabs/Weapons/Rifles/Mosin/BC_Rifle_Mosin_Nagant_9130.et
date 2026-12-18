@@ -1,9 +1,9 @@
-GenericEntity : "{B31929F65F0D0279}Prefabs/Weapons/Rifles/M14/Rifle_M21.et" {
+GenericEntity : "{03D6F1B1673E4298}Prefabs/Weapons/Rifles/Mosin/BC_Rifle_Mosin_Nagant_9130_base.et" {
  ID "5254ACCA959048B9"
  components {
   WeaponComponent "{CFBAA4B706BA66E8}" {
    components {
-    MuzzleComponent "{CA6BE4D6B867541F}" {
+    BCC_InternalMagMuzzleComponent "{CA6BE4D6B867541F}" {
      DispersionDiameter 0.18
      DispersionRange 200
     }
