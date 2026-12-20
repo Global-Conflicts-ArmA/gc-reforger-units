@@ -16,7 +16,7 @@ SCR_ChimeraCharacter : "{692B5A0EFD7FD678}Prefabs/Characters/Factions/BLUFOR/RHS
      Prefab "{FC5A946684852879}Prefabs/Characters/HeadGear/Helmet_MICH_ACH/Helmet_MICH2000_norotos_rail_green3_nvg.et"
     }
     LoadoutSlotInfo Jacket {
-     Prefab "{6B821D2639297965}Prefabs/Characters/Uniforms/Crye_shirt/Crye_G3_Shirt_MC.et"
+     Prefab "{7BA7FF3E9F68960E}Prefabs/Characters/Uniforms/Crye_Shirt/Jacket_Crye_Combat_Shirt_MC.et"
     }
     LoadoutSlotInfo Pants {
     }
@@ -30,7 +30,7 @@ SCR_ChimeraCharacter : "{692B5A0EFD7FD678}Prefabs/Characters/Factions/BLUFOR/RHS
     ItemsInitConfigurationItem "{65214E7772E2492B}" {
     }
     ItemsInitConfigurationItem "{65214E7772E2493A}" {
-     TargetStorage "Jacket/Crye_G3_Shirt_MC.et"
+     TargetStorage "Jacket/Jacket_Crye_Combat_Shirt_MC.et"
     }
     ItemsInitConfigurationItem "{65214E7772E24936}" {
      TargetStorage "Vest/Vest_JPC_okinawa_Coy_MG.et/radio/Pouch_AVS_MBITR_Radio_Coy.et"

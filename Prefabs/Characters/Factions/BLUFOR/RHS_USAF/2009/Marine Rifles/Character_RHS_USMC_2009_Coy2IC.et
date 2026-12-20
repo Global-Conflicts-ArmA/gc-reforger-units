@@ -67,13 +67,13 @@ SCR_ChimeraCharacter : "{0E6D12E696498921}Prefabs/Characters/Factions/BLUFOR/RHS
      }
     }
     ItemsInitConfigurationItem "{68E91187006306DC}" {
-     TargetStorage "Jacket/Shirt_FROG_WD.et"
+     TargetStorage "Jacket/Jacket_FROG_Combat_Shirt.et"
      PrefabsToSpawn {
       "{D69684663E89D6EA}Prefabs/Items/Equipment/Radios/US/Radio_ANPRC152A_OLD.et"
      }
     }
     ItemsInitConfigurationItem "{68E91187006306DD}" {
-     TargetStorage "Jacket/Shirt_FROG_WD.et"
+     TargetStorage "Jacket/Jacket_FROG_Combat_Shirt.et"
      PrefabsToSpawn {
       "{9C05543A503DB80E}Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et" "{9C05543A503DB80E}Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et"
      }

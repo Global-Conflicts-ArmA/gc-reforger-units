@@ -34,7 +34,7 @@ SCR_ChimeraCharacter : "{B26ECD634EF69482}Prefabs/Characters/Factions/OPFOR/GC_S
      InheritParentSkeleton 0
     }
     LoadoutSlotInfo Pants {
-     Prefab "{5E0AD6D55C0B9657}Prefabs/Characters/Uniforms/Pants_TrousersV2/Pants_TrousersV2_Grey.et"
+     Prefab "{5A8C9A020BD7ABA6}Prefabs/Characters/Uniforms/Pants_Trousers_01/Pants_Trousers_01_DarkGrey.et"
     }
     LoadoutSlotInfo Boots {
      Prefab "{203EEA924B049EF1}Prefabs/Characters/Footwear/JungleBoots_01/JungleBoots_01.et"
@@ -51,7 +51,7 @@ SCR_ChimeraCharacter : "{B26ECD634EF69482}Prefabs/Characters/Factions/OPFOR/GC_S
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{65F4D2AD3935C1FC}" {
-     TargetStorage "Pants/Pants_TrousersV2_Grey.et"
+     TargetStorage "Pants/Pants_Trousers_01_DarkGrey.et"
     }
     ItemsInitConfigurationItem "{65F4D2A2AA09FD5F}" {
      TargetStorage "Jacket/Jacket_M88_TTsKO.et"

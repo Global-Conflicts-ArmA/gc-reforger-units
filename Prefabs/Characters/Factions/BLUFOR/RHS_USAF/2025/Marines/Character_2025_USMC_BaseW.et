@@ -9,29 +9,29 @@ SCR_ChimeraCharacter : "{3967948B72443B25}Prefabs/Characters/Factions/BLUFOR/RHS
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Jacket {
-     Prefab "{3CAAF09E83B1DC3C}Prefabs/Characters/Uniforms/Shirt_FROG/Shirt_FROG_WD.et"
+     Prefab "{1CF302A33F29FBEF}Prefabs/Characters/Uniforms/Jacket_FROG_Combat_Shirt.et"
     }
     LoadoutSlotInfo Pants {
-     Prefab "{6AB179C7B0A85B55}Prefabs/Characters/Uniforms/Pants_FROG/Pants_FROG_WD.et"
+     Prefab "{76D80043D6BFFB57}Prefabs/Characters/Uniforms/Pants_FROG_Trousers.et"
     }
    }
   }
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{6063106E91310A3D}" {
-     TargetStorage "Pants/Pants_FROG_WD.et"
+     TargetStorage "Pants/Pants_FROG_Trousers.et"
      PrefabsToSpawn + {
       "{BA0AD5FBC86E88D3}Prefabs/Characters/Eyewear/crossbow/Eyewear_ess_crossbow.et" "{D4ABE8F396146587}Prefabs/Characters/Eyewear/crossbow/Eyewear_ess_crossbow_clr.et" "{9C030889E9A05770}Prefabs/Characters/Eyewear/npp_strelok/Eyewear_npp_strelok.et" "{B370D7A2DDBB73B7}Prefabs/Characters/HeadGear/Balaclavas/Balaclava_v1/Balaclava_v1_Coyote_brown.et"
      }
     }
     ItemsInitConfigurationItem "{651D048C906638EA}" {
-     TargetStorage "Jacket/Shirt_FROG_WD.et"
+     TargetStorage "Jacket/Jacket_FROG_Combat_Shirt.et"
     }
     ItemsInitConfigurationItem "{652B48EE86F65FD5}" {
-     TargetStorage "Jacket/Shirt_FROG_WD.et"
+     TargetStorage "Jacket/Jacket_FROG_Combat_Shirt.et"
     }
     ItemsInitConfigurationItem "{66B4211E199B8F9A}" {
-     TargetStorage "Jacket/Shirt_FROG_WD.et"
+     TargetStorage "Jacket/Jacket_FROG_Combat_Shirt.et"
      PrefabsToSpawn {
       "{59E0D9B5B6967152}Prefabs/Items/Equipment/Nightvision/PVS31/NVG_PVS31_WP.et"
      }

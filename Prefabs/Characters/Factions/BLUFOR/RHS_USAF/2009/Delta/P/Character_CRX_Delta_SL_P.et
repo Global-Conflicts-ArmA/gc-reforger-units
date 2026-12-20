@@ -41,13 +41,13 @@ SCR_ChimeraCharacter : "{FE0970414F43AF15}Prefabs/Characters/Factions/BLUFOR/RHS
      Prefab "{9217AA3FB1E4C6F1}Prefabs/Characters/HeadGear/Helmet_MICH_ACH/Helmet_MICH2000_norotos_rail_green2_nvg.et"
     }
     LoadoutSlotInfo Jacket {
-     Prefab "{801763CF140F78D8}Prefabs/Characters/Uniforms/Crye_shirt/Crye_G3_Shirt_M81.et"
+     Prefab "{59671155DDBAD871}Prefabs/Characters/Uniforms/Crye_Shirt/Jacket_Crye_Combat_Shirt_M81.et"
     }
     LoadoutSlotInfo ArmoredVest {
      Prefab "{8EA3CB650C1DF461}Prefabs/Characters/Vests/Vest_AVS/Vest_AVS_6x9_Coy.et"
     }
     LoadoutSlotInfo Pants {
-     Prefab "{C83D445A20ACA490}Prefabs/Characters/Uniforms/Crye_pants/Crye_G3_Pants_MC.et"
+     Prefab "{2FDEBA2FF1B7759E}Prefabs/Characters/Uniforms/Crye_Pants/crye_pants_mc.et"
     }
     LoadoutSlotInfo Boots {
      Prefab "{057E63449502EBCA}Prefabs/Characters/Footwear/Boots_Salomon/Footwear_Salomon.et"
@@ -66,7 +66,7 @@ SCR_ChimeraCharacter : "{FE0970414F43AF15}Prefabs/Characters/Factions/BLUFOR/RHS
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{65214E7772E2492B}" {
-     TargetStorage "Pants/Crye_G3_Pants_MC.et"
+     TargetStorage "Pants/crye_pants_mc.et"
     }
     ItemsInitConfigurationItem "{65214E7772E2493A}" {
     }

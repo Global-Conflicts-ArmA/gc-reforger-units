@@ -30,7 +30,7 @@ SCR_ChimeraCharacter : "{B889387E9A33D667}Prefabs/Characters/Factions/BLUFOR/RHS
      Prefab "{010C6089A09A83B0}Prefabs/Characters/Uniforms/Crye_pants/Crye_G3_Pants_AOR1.et"
     }
     LoadoutSlotInfo Boots {
-     Prefab "{F68F4352DA8882E6}Prefabs/Characters/Footwear/CombatBoots_Rocky_S2Vs.et"
+     Prefab "{21B331B5FA807997}Prefabs/Characters/Footwear/Boots_Rocky_SV2/Footwear_Rocky_SV2.et"
     }
     LoadoutSlotInfo HandWear {
      Prefab "{C37319084759FB90}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack.et"

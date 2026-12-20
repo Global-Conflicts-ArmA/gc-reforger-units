@@ -17,14 +17,14 @@ SCR_ChimeraCharacter : "{4C362B06571604F9}Prefabs/Characters/Factions/OPFOR/GC_S
      Prefab "{45990536E93CA54A}Prefabs/Characters/Uniforms/Jacket_VKPO.et"
     }
     LoadoutSlotInfo Pants {
-     Prefab "{B7099583FE6B3C70}Prefabs/Characters/Uniforms/Pants_TrousersV2/Pants_TrousersV2_CoyoteBrown.et"
+     Prefab "{ECCC7BDEA2F3D3A5}Prefabs/Characters/Uniforms/Crye_Pants/crye_pants_CoyoteBrown.et"
     }
    }
   }
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{65F4D2AD3935C1FC}" {
-     TargetStorage "Pants/Pants_TrousersV2_CoyoteBrown.et"
+     TargetStorage "Pants/crye_pants_CoyoteBrown.et"
     }
     ItemsInitConfigurationItem "{65F4D2A2AA09FD5F}" {
      TargetStorage "Jacket/Jacket_VKPO.et"
