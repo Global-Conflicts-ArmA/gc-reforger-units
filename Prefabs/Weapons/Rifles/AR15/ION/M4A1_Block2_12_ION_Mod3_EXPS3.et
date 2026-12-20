@@ -6,9 +6,9 @@ GenericEntity : "{6BF11831A2DD4477}Prefabs/Weapons/Rifles/AR15/Rifle_Pronto_M4A1
     AttachmentSlotComponent "{66F2A16839D0CBDD}" {
      AttachmentSlot InventoryStorageSlot HandguardRISBottom {
       Offset 0 -0.0027 0
-      Prefab "{42B424630BBFB849}Prefabs/Weapons/Attachments/Grips/BCM_Mod3_MLOK_Black.et"
+      Prefab "{BCAC65BB62B64F68}Prefabs/Weapons/Attachments/Grips/Grip_BCM_Mod3/Grip_BCM_Mod3_FDE.et"
      }
-     AttachmentType AttachmentProntoAR15MLOKGripShort "{66F2A1682436B3D8}" {
+     AttachmentType AttachmentProntoAR15MLOKGrip "{66F2A1682436B3D8}" {
      }
     }
     AttachmentSlotComponent "{66F2A16B6AA86E01}" {

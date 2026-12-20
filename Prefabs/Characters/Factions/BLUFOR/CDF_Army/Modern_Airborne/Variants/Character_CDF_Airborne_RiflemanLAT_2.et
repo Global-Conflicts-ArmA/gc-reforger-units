@@ -28,16 +28,16 @@ SCR_ChimeraCharacter : "{9275A3F9875F9498}Prefabs/Characters/Factions/BLUFOR/CDF
      Prefab "{E9E63B412D6ED1EF}Prefabs/Characters/Uniforms/Pants_TrousersV2/Pants_TrousersV2_Multicam.et"
     }
     LoadoutSlotInfo Boots {
-     Prefab "{51ACA33D999D2D71}Prefabs/Characters/Footwear/Saloman_XUltra/Boots_Salomon_XUltra_Brown.et"
+     Prefab "{057E63449502EBCA}Prefabs/Characters/Footwear/Boots_Salomon/Footwear_Salomon.et"
     }
     LoadoutSlotInfo Vest {
      Prefab "{9BB1F5C1FBD11BB7}Prefabs/Characters/Vests/Vest_AVS/Variants/Vest_AVS_okinawa_Coy_6x9_3.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{1D6662908A910492}Prefabs/Characters/Handwear/Gloves_511_Competition/Gloves_511_Competition_Tan.et"
+     Prefab "{4E37FE174E8C266C}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Coyote.et"
     }
     LoadoutSlotInfo Face {
-     Prefab "{01F22587CAF3C10C}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_MC.et"
+     Prefab "{F666F01271F1BCC3}Prefabs/Characters/HeadGear/Balaclavas/Balaclava_v1/Balaclava_v1_Multicam.et"
     }
    }
   }

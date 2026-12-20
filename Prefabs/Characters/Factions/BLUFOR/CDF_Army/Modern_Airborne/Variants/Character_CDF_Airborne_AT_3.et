@@ -28,7 +28,7 @@ SCR_ChimeraCharacter : "{9275A3F9875F9498}Prefabs/Characters/Factions/BLUFOR/CDF
      Prefab "{B3A77D1B193C84D4}Prefabs/Characters/Uniforms/Pants_CCUE/Pants_CCUE_Multicam.et"
     }
     LoadoutSlotInfo Boots {
-     Prefab "{61FB783FCC4AA8BA}Prefabs/Characters/Footwear/AKU_Pilgrim/Boots_AKU_Pilgrim_Brown.et"
+     Prefab "{057E63449502EBCA}Prefabs/Characters/Footwear/Boots_Salomon/Footwear_Salomon.et"
     }
     LoadoutSlotInfo Back {
      Prefab "{0D39750E5695B9D8}Prefabs/Items/Equipment/Backpacks/Backpack_RPG_Gunner.et"
@@ -40,7 +40,7 @@ SCR_ChimeraCharacter : "{9275A3F9875F9498}Prefabs/Characters/Factions/BLUFOR/CDF
      Prefab "{4E37FE174E8C266C}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Coyote.et"
     }
     LoadoutSlotInfo Face {
-     Prefab "{EBE19DDC0B1B23E1}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_CB.et"
+     Prefab "{B370D7A2DDBB73B7}Prefabs/Characters/HeadGear/Balaclavas/Balaclava_v1/Balaclava_v1_Coyote_brown.et"
     }
    }
   }

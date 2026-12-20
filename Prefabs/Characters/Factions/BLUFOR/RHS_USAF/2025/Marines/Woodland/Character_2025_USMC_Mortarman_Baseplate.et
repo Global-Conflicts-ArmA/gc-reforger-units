@@ -28,7 +28,7 @@ SCR_ChimeraCharacter : "{F92C060CACCE8143}Prefabs/Characters/Factions/BLUFOR/RHS
     LoadoutSlotInfo Eyes {
     }
     LoadoutSlotInfo Ears {
-     Prefab "{0BAADA5C6E608DC7}Prefabs/Characters/HeadGear/Headsets/Headset_Comtac_IV/Headset_Comtac_IV_Green_Headband_01.et"
+     Prefab "{EB916F0BF524EF25}Prefabs/Characters/HeadGear/Headphones_Peltor/Headphones_Peltor_black.et"
     }
    }
   }

@@ -40,7 +40,7 @@ SCR_ChimeraCharacter : "{CAF8467FB693C584}Prefabs/Characters/Factions/BLUFOR/CDF
      Prefab "{46CD5E10628CF628}Prefabs/Characters/Vests/Vest_TV115/variants/Vest_TV115_Rifleman_OD2.et"
     }
     LoadoutSlotInfo Face {
-     Prefab "{01F22587CAF3C10C}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_MC.et"
+     Prefab "{F666F01271F1BCC3}Prefabs/Characters/HeadGear/Balaclavas/Balaclava_v1/Balaclava_v1_Multicam.et"
     }
    }
   }

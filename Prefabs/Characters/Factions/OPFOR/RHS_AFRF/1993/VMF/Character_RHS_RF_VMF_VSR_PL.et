@@ -33,7 +33,7 @@ SCR_ChimeraCharacter : "{339E4CBA0363CDD8}Prefabs/Characters/Factions/OPFOR/RHS_
      Prefab "{391B384871CC7C4A}Prefabs/Characters/Vests/Vest_6B5_15/Variants/USSR/Vest_6B5_Officer.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{336AE3CB49E19608}Prefabs/Characters/Handwear/Gloves_Wool_01/Gloves_Wool_Black_01.et"
+     Prefab "{8266820FFDE17477}Prefabs/Characters/Handwear/Gloves_Wool_01/Gloves_Wool_01.et"
     }
    }
   }

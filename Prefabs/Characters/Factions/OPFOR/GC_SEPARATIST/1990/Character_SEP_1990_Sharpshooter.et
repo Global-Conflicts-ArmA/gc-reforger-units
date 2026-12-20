@@ -46,7 +46,7 @@ SCR_ChimeraCharacter : "{290CC7354CC97778}Prefabs/Characters/Factions/OPFOR/GC_S
      Prefab ""
     }
     LoadoutSlotInfo Face {
-     Prefab "{D693648384A61D89}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_RG.et"
+     Prefab "{7621C7D9145AF8D5}Prefabs/Characters/HeadGear/Balaclavas/Balaclava_v1/Balaclava_v1_OD.et"
     }
    }
   }

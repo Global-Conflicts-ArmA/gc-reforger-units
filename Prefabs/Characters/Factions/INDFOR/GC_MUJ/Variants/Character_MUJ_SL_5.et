@@ -26,7 +26,7 @@ SCR_ChimeraCharacter : "{3993601378439CD1}Prefabs/Characters/Factions/INDFOR/GC_
    InitialInventoryItems {
     ItemsInitConfigurationItem "{66A130BB52DE58C1}" {
      PrefabsToSpawn + {
-      "{9361BEC03E52E6F8}Prefabs/Weapons/Handguns/Handheld Rocket Flares/Schermuly/Schermuly_Rocket_Flare_White.et"
+      "{327103CB218E7CA1}Prefabs/Weapons/Flares/Flare_RSP30_white.et"
      }
     }
     ItemsInitConfigurationItem "{66A130BB52DE5B30}" {

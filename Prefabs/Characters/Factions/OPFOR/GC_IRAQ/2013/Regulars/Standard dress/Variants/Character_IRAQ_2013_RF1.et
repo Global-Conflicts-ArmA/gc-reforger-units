@@ -34,7 +34,7 @@ SCR_ChimeraCharacter : "{795997BB56ADC8AA}Prefabs/Characters/Factions/OPFOR/GC_I
     ItemsInitConfigurationItem "{6946A164D8EA1DEA}" {
      TargetStorage "ArmoredVest/Vest_IBA_base_Collar-v2_wdl.et"
      PrefabsToSpawn {
-      "{D13A99EEED51784B}Prefabs/Items/Equipment/Flashlights/Flashlight_UK.et"
+      "{3A421547BC29F679}Prefabs/Items/Equipment/Flashlights/Flashlight_MX991/Flashlight_MX991.et"
      }
     }
     ItemsInitConfigurationItem "{6946F502305C4D0B}" {

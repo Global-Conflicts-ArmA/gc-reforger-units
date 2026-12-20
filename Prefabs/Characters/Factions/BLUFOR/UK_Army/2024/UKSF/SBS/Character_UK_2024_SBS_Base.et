@@ -62,7 +62,7 @@ SCR_ChimeraCharacter : "{542CBB6908CA71D8}Prefabs/Characters/Factions/BLUFOR/UK_
      TargetStorage "Jacket/Arcteryx_Gryphon_MC.et"
      TargetPurpose 64
      PrefabsToSpawn {
-      "{E70D7D7C92797E18}Prefabs/Items/Equipment/Accessories/Patches/Morale/Patch_UnionJack_Brown.et"
+      "{7256D98AF84B0140}Prefabs/Items/Equipment/Patches/GC_Patch_UnionJackSubbed_Olive.et"
      }
     }
     ItemsInitConfigurationItem "{6579089CF9721F78}" {

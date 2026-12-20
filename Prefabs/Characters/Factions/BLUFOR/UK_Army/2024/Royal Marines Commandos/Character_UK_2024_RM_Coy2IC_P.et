@@ -58,7 +58,7 @@ SCR_ChimeraCharacter : "{94DB2F66DDCD8783}Prefabs/Characters/Factions/BLUFOR/UK_
     }
     ItemsInitConfigurationItem "{6488D76467B90F01}" {
      PrefabsToSpawn {
-      "{156BC976EA1404DF}Prefabs/Weapons/Magazines/EMAG_FDE_556x45_AP.et" "{156BC976EA1404DF}Prefabs/Weapons/Magazines/EMAG_FDE_556x45_AP.et"
+      "{156BC976EA1404DF}Prefabs/Weapons/Magazines/EMAG/EMAG_FDE_556x45_AP.et" "{156BC976EA1404DF}Prefabs/Weapons/Magazines/EMAG/EMAG_FDE_556x45_AP.et"
      }
     }
     ItemsInitConfigurationItem "{6488D75AD42345BE}" {

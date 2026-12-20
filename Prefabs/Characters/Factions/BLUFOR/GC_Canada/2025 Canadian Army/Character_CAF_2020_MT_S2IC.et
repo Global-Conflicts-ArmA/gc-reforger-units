@@ -23,7 +23,7 @@ SCR_ChimeraCharacter : "{92C31261310A2D90}Prefabs/Characters/Factions/BLUFOR/GC_
      Prefab "{BD05886A0F6F195A}Prefabs/Characters/Vests/Vest_PCGen_III/Variants/Vest_PCGen_III_rifleman_shawplacard2.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{7122DDBD5520521F}Prefabs/Characters/Handwear/Gloves_511_Competition/Gloves_511_Competition_Green.et"
+     Prefab "{ABB779CFC2E11E89}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Covert.et"
     }
    }
   }

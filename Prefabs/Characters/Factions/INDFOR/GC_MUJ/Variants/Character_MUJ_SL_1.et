@@ -22,13 +22,13 @@ SCR_ChimeraCharacter : "{90214E35AA363179}Prefabs/Characters/Factions/INDFOR/GC_
    WeaponTemplate "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
   }
   CharacterHandWeaponSlotComponent "{5C9CA35B6F6B604C}" {
-   WeaponTemplate "{9361BEC03E52E6F8}Prefabs/Weapons/Handguns/Handheld Rocket Flares/Schermuly/Schermuly_Rocket_Flare_White.et"
+   WeaponTemplate "{327103CB218E7CA1}Prefabs/Weapons/Flares/Flare_RSP30_white.et"
   }
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{66A0F3C8F4CD51F9}" {
      PrefabsToSpawn + {
-      "{9361BEC03E52E6F8}Prefabs/Weapons/Handguns/Handheld Rocket Flares/Schermuly/Schermuly_Rocket_Flare_White.et"
+      "{327103CB218E7CA1}Prefabs/Weapons/Flares/Flare_RSP30_white.et"
      }
     }
    }

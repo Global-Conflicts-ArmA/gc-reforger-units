@@ -10,7 +10,7 @@ GenericEntity : "{3ECC2C220FEB61F3}Prefabs/Weapons/Rifles/AR15/Rifle_Pronto_M4A1
     }
     AttachmentSlotComponent "{66F2A16839D0CBDD}" {
      AttachmentSlot InventoryStorageSlot HandguardRISBottom {
-      Prefab "{4FF61771C481D4D4}Prefabs/Weapons/Attachments/Grips/Magpul_VFG_Short_BLK.et"
+      Prefab "{4FF61771C481D4D4}Prefabs/Weapons/Attachments/Grips/Grip_Magpul_VFG/Grip_Magpul_VFG_Short_Black.et"
      }
     }
     AttachmentSlotComponent "{66F2A16B6AA86E01}" {

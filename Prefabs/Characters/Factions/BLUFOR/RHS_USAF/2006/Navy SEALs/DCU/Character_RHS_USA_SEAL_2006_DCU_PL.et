@@ -19,7 +19,7 @@ SCR_ChimeraCharacter : "{7B2E27A574B79BCD}Prefabs/Characters/Factions/BLUFOR/RHS
      Prefab "{70B5348CD5387289}Prefabs/Characters/Vests/Vest_PCGen_II/Variants/Vest_PCGen_II_filbe.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{1D6662908A910492}Prefabs/Characters/Handwear/Gloves_511_Competition/Gloves_511_Competition_Tan.et"
+     Prefab "{4E37FE174E8C266C}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Coyote.et"
     }
    }
   }

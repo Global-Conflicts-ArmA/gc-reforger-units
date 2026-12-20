@@ -19,10 +19,10 @@ GenericEntity : "{595549A1D40B3DC9}Prefabs/Items/Equipment/Radios/RU/Radio_EMR_G
   }
   BaseLoadoutClothComponent "{5EA4A89F0D06E1DE}" {
    WornMaterialsOverride {
-    "{5FAFCB6B07DD96C6}Assets/Items/Equipment/Backpacks/Backpack_Radio/Data/antenna_01.emat" "{3513B60956B4BB8F}Assets/Items/Equipment/Radios/Assets/RadioBag_MARPAT_WD.emat"
+    "{3513B60956B4BB8F}Assets/Items/Equipment/Radios/Assets/RadioBag_MARPAT_WD.emat"
    }
    ItemMaterialsOverride {
-    "{5FAFCB6B07DD96C6}Assets/Items/Equipment/Backpacks/Backpack_Radio/Data/antenna_01.emat" "{3513B60956B4BB8F}Assets/Items/Equipment/Radios/Assets/RadioBag_MARPAT_WD.emat"
+    "{3513B60956B4BB8F}Assets/Items/Equipment/Radios/Assets/RadioBag_MARPAT_WD.emat"
    }
   }
  }

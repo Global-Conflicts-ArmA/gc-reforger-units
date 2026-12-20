@@ -35,10 +35,10 @@ SCR_ChimeraCharacter : "{9408E4F80F400450}Prefabs/Characters/Factions/BLUFOR/CDF
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{647D5B11AAD7A21D}" {
-     TargetStorage "Jacket/Crye_G3_Combat_Shirt_UKC_MC.et"
+     TargetStorage "Jacket/Jacket_Crye_Combat_Shirt_MC.et"
     }
     ItemsInitConfigurationItem "{68829C1787C91897}" {
-     TargetStorage "Jacket/Crye_G3_Combat_Shirt_UKC_MC.et"
+     TargetStorage "Jacket/Jacket_Crye_Combat_Shirt_MC.et"
     }
     ItemsInitConfigurationItem "{647D5B112618E799}" {
      TargetStorage "Vest/Vest_TV115_MG_FG.et/grenade/Pouch_GP106_RGD_Pouch_2_FG.et"

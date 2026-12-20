@@ -16,7 +16,7 @@ SCR_ChimeraCharacter : "{0AED20D4643D4223}Prefabs/Characters/Factions/OPFOR/GC_I
      Prefab "{D862E18B6713264C}Prefabs/Characters/Vests/Vest_IBA/Variants/OTV/Vest_OTV_GP_3CD.et"
     }
     LoadoutSlotInfo Boots {
-     Prefab "{3E907D6732445C0F}Prefabs/Characters/Footwear/Boots_DMS_UK_01.et"
+     Prefab "{DAAFD15478BDE1C3}Prefabs/Characters/Footwear/CombatBoots_US_01.et"
     }
     LoadoutSlotInfo Back {
      Prefab "{BC4ABD18AF9564D5}Prefabs/Items/Equipment/Backpacks/FILBE_Backpack_Heavy.et"

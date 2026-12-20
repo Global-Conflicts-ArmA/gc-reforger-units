@@ -5,7 +5,7 @@ GenericEntity : "{9CEC9F2DDA398BE4}Prefabs/Weapons/Rifles/AR15/Rifle_Pronto_M4A5
    components {
     AttachmentSlotComponent "{66F2A16839D0CBDD}" {
      AttachmentSlot InventoryStorageSlot HandguardRISBottom {
-      Prefab "{42B424630BBFB849}Prefabs/Weapons/Attachments/Grips/BCM_Mod3_MLOK_Black.et"
+      Prefab "{BCAC65BB62B64F68}Prefabs/Weapons/Attachments/Grips/Grip_BCM_Mod3/Grip_BCM_Mod3_FDE.et"
      }
     }
     AttachmentSlotComponent "{66F2A168B459C24F}" {

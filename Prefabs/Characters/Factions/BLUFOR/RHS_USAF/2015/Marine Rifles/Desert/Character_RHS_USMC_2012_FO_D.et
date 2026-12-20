@@ -13,7 +13,7 @@ SCR_ChimeraCharacter : "{00B32E636848EED1}Prefabs/Characters/Factions/BLUFOR/RHS
      Prefab "{70B5348CD5387289}Prefabs/Characters/Vests/Vest_PCGen_II/Variants/Vest_PCGen_II_filbe.et"
     }
     LoadoutSlotInfo Ears {
-     Prefab "{E3F4AFB588BF9A39}Prefabs/Characters/HeadGear/Headsets/Headset_Bowman_Elite/Headset_Bowman_Elite_01.et"
+     Prefab "{6D6ADA201AD4E09B}Prefabs/Characters/HeadGear/Headphones_Peltor/Headphones_Peltor_olive.et"
     }
    }
   }

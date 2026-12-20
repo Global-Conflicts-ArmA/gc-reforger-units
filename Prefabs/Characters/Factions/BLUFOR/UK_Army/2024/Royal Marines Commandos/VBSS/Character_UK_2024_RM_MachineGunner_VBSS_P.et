@@ -34,7 +34,7 @@ SCR_ChimeraCharacter : "{581A13A0B9510CCF}Prefabs/Characters/Factions/BLUFOR/UK_
     ItemsInitConfigurationItem "{65D7579CFD76F7F9}" {
      TargetStorage "Jacket/Crye_G4_Combat_Shirt_Black.et"
      PrefabsToSpawn {
-      "{E07CA7ABAB2DB7B1}Prefabs/Items/Equipment/Accessories/Patches/Morale/Patch_UnionJack_Black.et"
+      "{17666CDC20C7AB99}Prefabs/Items/Equipment/Patches/GC_Patch_UnionJackSubbed_BW.et"
      }
     }
    }

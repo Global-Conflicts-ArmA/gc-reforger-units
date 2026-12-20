@@ -7,7 +7,7 @@ SCR_ChimeraCharacter : "{DBD3187CC6FB6A85}Prefabs/Characters/Factions/BLUFOR/US_
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo HandWear {
-     Prefab "{77DCAE8D2D17F796}Prefabs/Characters/Handwear/Gloves_Oakley_SI/Gloves_Oakley_SI_OldGen.et"
+     Prefab "{8D4A4DF9111F0682}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Blk.et"
     }
     LoadoutSlotInfo EyeWear {
     }

@@ -20,7 +20,7 @@ SCR_ChimeraCharacter : "{B522F4D4D4787B6B}Prefabs/Characters/Factions/BLUFOR/CDF
      Prefab "{0173352E33F0D50D}Prefabs/Characters/HeadGear/Helmet_OPSCORE/variants/Helmet_OPSCORE_XP_MC_AMP_CDF.et"
     }
     LoadoutSlotInfo Jacket {
-     Prefab "{EAFA87B10814B801}Prefabs/Characters/Uniforms/Crye/Crye_G3/Crye_G3_Combat_Shirt_Rolled_UKC_MC.et"
+     Prefab "{E8EAD526CA6BCA16}Prefabs/Characters/Uniforms/Crye_Shirt/Jacket_Crye_Combat_Shirt_Rolled_multicam.et"
     }
     LoadoutSlotInfo Pants {
     }
@@ -36,7 +36,7 @@ SCR_ChimeraCharacter : "{B522F4D4D4787B6B}Prefabs/Characters/Factions/BLUFOR/CDF
     ItemsInitConfigurationItem "{5D7CC173E6675BF5}" {
     }
     ItemsInitConfigurationItem "{64A8A5EE3A0D0ABA}" {
-     TargetStorage "Jacket/Crye_G3_Combat_Shirt_Rolled_UKC_MC.et"
+     TargetStorage "Jacket/Jacket_Crye_Combat_Shirt_Rolled_multicam.et"
     }
     ItemsInitConfigurationItem "{647D5B1183FEE958}" {
     }

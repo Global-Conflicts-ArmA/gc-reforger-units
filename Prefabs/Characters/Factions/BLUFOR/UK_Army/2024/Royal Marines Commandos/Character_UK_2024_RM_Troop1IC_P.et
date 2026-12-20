@@ -14,7 +14,7 @@ SCR_ChimeraCharacter : "{94DB2F66DDCD8783}Prefabs/Characters/Factions/BLUFOR/UK_
    WeaponTemplate "{09BCBA657FCC1C71}Prefabs/Weapons/Grenades/L132/Smoke_L132A2.et"
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
-   WeaponTemplate "{E284DC8401AE8648}Prefabs/Weapons/Rifles/KAC KS/KAC_KS1_L403A1_FDE.et"
+   WeaponTemplate "{E284DC8401AE8648}Prefabs/Weapons/Rifles/L403A1/KAC_KS1_L403A1_FDE.et"
   }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
@@ -70,7 +70,7 @@ SCR_ChimeraCharacter : "{94DB2F66DDCD8783}Prefabs/Characters/Factions/BLUFOR/UK_
     ItemsInitConfigurationItem "{610CC31278A75ED6}" {
      TargetStorage "Vest/Webbing_JayJays_Gen4_Commander_02.et/UtilPouch3/Pouch_JayJays_Gen4_Utility_04.et"
      PrefabsToSpawn {
-      "{156BC976EA1404DF}Prefabs/Weapons/Magazines/EMAG_FDE_556x45_AP.et" "{156BC976EA1404DF}Prefabs/Weapons/Magazines/EMAG_FDE_556x45_AP.et"
+      "{156BC976EA1404DF}Prefabs/Weapons/Magazines/EMAG/EMAG_FDE_556x45_AP.et" "{156BC976EA1404DF}Prefabs/Weapons/Magazines/EMAG/EMAG_FDE_556x45_AP.et"
      }
     }
     ItemsInitConfigurationItem "{6488D76467B90CEE}" {

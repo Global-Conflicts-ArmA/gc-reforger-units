@@ -30,10 +30,10 @@ SCR_ChimeraCharacter : "{9275A3F9875F9498}Prefabs/Characters/Factions/BLUFOR/CDF
      Prefab "{7037EC6C2C7E96A7}Prefabs/Characters/Vests/Vest_TV102/variants/Vest_TV102_rifleman_MC_3.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{AF7F61D44DEAE92A}Prefabs/Characters/Handwear/Gloves_Mechanix_MPact/Gloves_Mechanix_MPact_MC.et"
+     Prefab "{B9FA26F5990CDEDD}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_MC.et"
     }
     LoadoutSlotInfo Face {
-     Prefab "{D693648384A61D89}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_RG.et"
+     Prefab "{7621C7D9145AF8D5}Prefabs/Characters/HeadGear/Balaclavas/Balaclava_v1/Balaclava_v1_OD.et"
     }
    }
   }

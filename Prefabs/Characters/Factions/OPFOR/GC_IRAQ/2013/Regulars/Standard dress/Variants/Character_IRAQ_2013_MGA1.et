@@ -22,7 +22,7 @@ SCR_ChimeraCharacter : "{0AED20D4643D4223}Prefabs/Characters/Factions/OPFOR/GC_I
      Prefab "{ED5574EA7F63B457}Prefabs/Characters/Vests/Vest_Type56/Vest_Type56.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{7122DDBD5520521F}Prefabs/Characters/Handwear/Gloves_511_Competition/Gloves_511_Competition_Green.et"
+     Prefab "{ABB779CFC2E11E89}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Covert.et"
     }
    }
   }
@@ -31,7 +31,7 @@ SCR_ChimeraCharacter : "{0AED20D4643D4223}Prefabs/Characters/Factions/OPFOR/GC_I
     ItemsInitConfigurationItem "{6946A164D8EA1DEA}" {
      TargetStorage "ArmoredVest/Vest_OTV_GP_CB.et"
      PrefabsToSpawn {
-      "{D13A99EEED51784B}Prefabs/Items/Equipment/Flashlights/Flashlight_UK.et"
+      "{3A421547BC29F679}Prefabs/Items/Equipment/Flashlights/Flashlight_MX991/Flashlight_MX991.et"
      }
     }
     ItemsInitConfigurationItem "{69488D3E3D0741F4}" {

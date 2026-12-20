@@ -10,7 +10,7 @@ GenericEntity : "{338C1CB5D8612292}Prefabs/Weapons/Rifles/M4/Rifle_M4_RAS_PEQ.et
     }
     AttachmentSlotComponent "{5EA2BE949ECF03E3}" {
      AttachmentSlot RHS_SlidingInventoryStorageSlot "{5EA2BE9573F14F0C}" {
-      Prefab "{F897BC2D6076C5EE}Prefabs/Weapons/Attachments/Lights/PEQ_2A/Pronto_PEQ_2A_BLK.et"
+      Prefab "{5AE8F3A22BDB534F}Prefabs/Weapons/Attachments/Lasers/anpeq15/Laser_ANPEQ15_black.et"
      }
     }
    }

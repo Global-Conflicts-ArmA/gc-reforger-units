@@ -20,7 +20,7 @@ GameEntity : "{2DEF0327711C9EAD}Prefabs/Characters/HeadGear/Helmet_MICH_ACH/Helm
      Prefab "{E2AEE09BA445A688}Prefabs/Characters/Eyewear/npp_kondor/Eyewear_npp_kondor.et"
     }
     RHS_LoadoutSlotInfo Masks {
-     Prefab "{D693648384A61D89}Prefabs/Characters/HeadGear/Masks/Masks_Snood/Masks_Snood_RG.et"
+     Prefab "{7621C7D9145AF8D5}Prefabs/Characters/HeadGear/Balaclavas/Balaclava_v1/Balaclava_v1_OD.et"
     }
     RHS_LoadoutSlotInfo BackVelcro {
      Prefab "{397A4D4ED2E51C6A}Prefabs/Items/Equipment/Nightvision/PVS31/PVS_31_BatPack_BLK.et"

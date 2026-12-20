@@ -22,7 +22,7 @@ SCR_ChimeraCharacter : "{2C2031FC799B0EEC}Prefabs/Characters/Factions/INDFOR/GC_
      Prefab "{0587D0BB60D066D6}Prefabs/Characters/Vests/Vest_6B23/Variants/Vest_6b23_6Sh117_pouches_base.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{09DC6F485470470E}Prefabs/Characters/Handwear/Gloves_Leather_01/Gloves_Leather_Black_01.et"
+     Prefab "{4F71E7468E78DDD2}Prefabs/Characters/Handwear/Gloves_Leather_01/Gloves_Leather_01.et"
     }
     LoadoutSlotInfo EarWear {
      Prefab "{F8554F236521F974}Prefabs/Characters/HeadGear/Headphones_6M2/headphones_6m2.et"

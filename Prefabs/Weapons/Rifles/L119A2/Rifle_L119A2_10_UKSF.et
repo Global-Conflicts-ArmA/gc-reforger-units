@@ -10,18 +10,18 @@ GenericEntity : "{5E822BC45B4C6D73}Prefabs/Weapons/Rifles/L119A2/Rifle_L119A2_10
     }
     AttachmentSlotComponent "{646946560ADCE409}" {
      AttachmentSlot InventoryStorageSlot Foregrip {
-      Prefab "{4FF61771C481D4D4}Prefabs/Weapons/Attachments/Grips/Magpul_VFG_Short_BLK.et"
+      Prefab "{4FF61771C481D4D4}Prefabs/Weapons/Attachments/Grips/Grip_Magpul_VFG/Grip_Magpul_VFG_Short_Black.et"
      }
     }
     MuzzleComponent "{CA6BE4D6B867541F}" {
      components {
       AttachmentSlotComponent "{5D527627CCB8F756}" {
        AttachmentSlot InventoryStorageSlot Flashhider {
-        Prefab "{327D7B30288149BF}Prefabs/Weapons/Attachments/Muzzle/Suppressors/Suppressor_SF_FA556SA.et"
+        Prefab "{327D7B30288149BF}Prefabs/Weapons/Attachments/Muzzle/Suppressors/Suppressor_SF_FA556SA/Suppressor_SF_FA556SA_01.et"
        }
       }
      }
-     MagazineTemplate "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG_BLK_556x45_AP.et"
+     MagazineTemplate "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG/EMAG_BLK_556x45_AP.et"
     }
    }
   }

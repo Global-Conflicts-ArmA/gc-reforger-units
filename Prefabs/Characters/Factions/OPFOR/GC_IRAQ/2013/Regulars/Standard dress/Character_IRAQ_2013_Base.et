@@ -46,7 +46,7 @@ SCR_ChimeraCharacter : "{37578B1666981FCE}Prefabs/Characters/Core/Character_Base
      Prefab "{EF748F4EEEFEE0CA}Prefabs/Characters/Uniforms/BDU Trousers/BDU_Trousers_Tucked_DCU.et"
     }
     LoadoutSlotInfo Boots {
-     Prefab "{3E907D6732445C0F}Prefabs/Characters/Footwear/Boots_DMS_UK_01.et"
+     Prefab "{DAAFD15478BDE1C3}Prefabs/Characters/Footwear/CombatBoots_US_01.et"
     }
     LoadoutSlotInfo Vest {
     }

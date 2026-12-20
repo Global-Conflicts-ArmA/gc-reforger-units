@@ -1,5 +1,5 @@
 MatPBRBasic {
  Color 0.361 0.361 0.361 1
- BCRMap "{C952BD0E2CD984AF}Prefabs/Items/Equipment/Extended LR Radios/Assets/TextureEMR.edds"
- NMOMap "{5ED7D26E9BE767DB}Assets/Items/Equipment/Backpacks/Backpack_Radio/Data/RadioBag_01_NMO.edds"
+ BCRMap "{C952BD0E2CD984AF}Assets/Items/Equipment/Radios/Assets/TextureEMR.edds"
+ NMOMap "{AFFD4A99902561FA}Assets/Items/Equipment/Radios/Radio_ANPRC77/Data/Radio_ANPRC77_01_NMO.edds"
 }

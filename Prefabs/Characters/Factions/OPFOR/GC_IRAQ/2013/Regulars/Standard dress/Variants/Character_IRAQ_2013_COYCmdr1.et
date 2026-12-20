@@ -22,7 +22,7 @@ SCR_ChimeraCharacter : "{D557E66550D0B682}Prefabs/Characters/Factions/OPFOR/GC_I
      Prefab "{568823B04C3D3516}Prefabs/Characters/Vests/Vest_Lifchik/Vest_Lifchik_CL.et"
     }
     LoadoutSlotInfo HandWear {
-     Prefab "{7122DDBD5520521F}Prefabs/Characters/Handwear/Gloves_511_Competition/Gloves_511_Competition_Green.et"
+     Prefab "{ABB779CFC2E11E89}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Covert.et"
     }
    }
   }

@@ -59,25 +59,25 @@ SCR_ChimeraCharacter : "{C0358E410861BD1D}Prefabs/Characters/Factions/BLUFOR/UK_
     ItemsInitConfigurationItem "{6576BD34CBAC1B5D}" {
      TargetStorage "Vest/Webbing_JayJays_Gen4_Rifleman_01.et/MagPouch/Pouch_JayJays_Gen4_Magazine_01.et"
      PrefabsToSpawn {
-      "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG_BLK_556x45_AP.et" "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG_BLK_556x45_AP.et"
+      "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG/EMAG_BLK_556x45_AP.et" "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG/EMAG_BLK_556x45_AP.et"
      }
     }
     ItemsInitConfigurationItem "{6576BD34CBAC1B48}" {
      TargetStorage "Vest/Webbing_JayJays_Gen4_Rifleman_01.et/MagPouch2/Pouch_JayJays_Gen4_Magazine_02_Alt.et"
      PrefabsToSpawn {
-      "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG_BLK_556x45_AP.et" "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG_BLK_556x45_AP.et"
+      "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG/EMAG_BLK_556x45_AP.et" "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG/EMAG_BLK_556x45_AP.et"
      }
     }
     ItemsInitConfigurationItem "{6576BD34CBAC1B4A}" {
      TargetStorage "Vest/Webbing_JayJays_Gen4_Rifleman_01.et/MagPouch3/Pouch_JayJays_Gen4_Magazine_01_Alt_v2.et"
      PrefabsToSpawn {
-      "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG_BLK_556x45_AP.et" "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG_BLK_556x45_AP.et"
+      "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG/EMAG_BLK_556x45_AP.et" "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG/EMAG_BLK_556x45_AP.et"
      }
     }
     ItemsInitConfigurationItem "{6576BD34CBAC1B4B}" {
      TargetStorage "Vest/Webbing_JayJays_Gen4_Rifleman_01.et/MagPouch4/Pouch_JayJays_Gen4_Magazine_02_v2.et"
      PrefabsToSpawn {
-      "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG_BLK_556x45_AP.et" "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG_BLK_556x45_AP.et"
+      "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG/EMAG_BLK_556x45_AP.et" "{9ED23716CB425EDC}Prefabs/Weapons/Magazines/EMAG/EMAG_BLK_556x45_AP.et"
      }
     }
     ItemsInitConfigurationItem "{6576BD34CBAC1B4D}" {

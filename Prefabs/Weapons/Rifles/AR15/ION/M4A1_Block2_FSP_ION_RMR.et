@@ -5,7 +5,7 @@ GenericEntity : "{3ECC2C220FEB61F3}Prefabs/Weapons/Rifles/AR15/Rifle_Pronto_M4A1
    components {
     AttachmentSlotComponent "{66F2A168B459C24F}" {
      AttachmentSlot InventoryStorageSlot HandguardRISRight {
-      Prefab "{051E6F5F543F5416}Prefabs/Weapons/Attachments/Lights/SF_M600/Pronto_SF_M600_Offset_BLK.et"
+      Prefab "{C32EC74B4B0C8CA1}Prefabs/Weapons/Attachments/Lights/Light_m300c_blk.et"
      }
     }
     AttachmentSlotComponent "{66F2A16B6AA86E01}" {
