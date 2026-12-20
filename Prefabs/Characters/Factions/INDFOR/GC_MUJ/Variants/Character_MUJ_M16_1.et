@@ -45,13 +45,13 @@ SCR_ChimeraCharacter : "{D3F29763F96877CD}Prefabs/Characters/Factions/INDFOR/GC_
     ItemsInitConfigurationItem "{669B08DDD89B99B9}" {
      TargetStorage "Vest/Vest_Type56.et"
      PrefabsToSpawn {
-      "{15DE59A0089AA290}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_20rnd_Ball.et" "{15DE59A0089AA290}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_20rnd_Ball.et" "{15DE59A0089AA290}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_20rnd_Ball.et" "{15DE59A0089AA290}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_20rnd_Ball.et" "{15DE59A0089AA290}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_20rnd_Ball.et"
+      "{A6CB2341FEC6FD1A}Prefabs/Weapons/Magazines/XM177E2/BC_Magazine_556x45_XM177_20rnd_M855_Ball.et" "{A6CB2341FEC6FD1A}Prefabs/Weapons/Magazines/XM177E2/BC_Magazine_556x45_XM177_20rnd_M855_Ball.et" "{A6CB2341FEC6FD1A}Prefabs/Weapons/Magazines/XM177E2/BC_Magazine_556x45_XM177_20rnd_M855_Ball.et" "{A6CB2341FEC6FD1A}Prefabs/Weapons/Magazines/XM177E2/BC_Magazine_556x45_XM177_20rnd_M855_Ball.et" "{A6CB2341FEC6FD1A}Prefabs/Weapons/Magazines/XM177E2/BC_Magazine_556x45_XM177_20rnd_M855_Ball.et"
      }
     }
     ItemsInitConfigurationItem "{66A94EC579C88349}" {
      TargetStorage "Jacket/Jacket_ShirtLong_5.et"
      PrefabsToSpawn {
-      "{15DE59A0089AA290}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_20rnd_Ball.et" "{15DE59A0089AA290}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_20rnd_Ball.et" "{15DE59A0089AA290}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_20rnd_Ball.et"
+      "{A6CB2341FEC6FD1A}Prefabs/Weapons/Magazines/XM177E2/BC_Magazine_556x45_XM177_20rnd_M855_Ball.et" "{A6CB2341FEC6FD1A}Prefabs/Weapons/Magazines/XM177E2/BC_Magazine_556x45_XM177_20rnd_M855_Ball.et" "{A6CB2341FEC6FD1A}Prefabs/Weapons/Magazines/XM177E2/BC_Magazine_556x45_XM177_20rnd_M855_Ball.et"
      }
     }
    }
