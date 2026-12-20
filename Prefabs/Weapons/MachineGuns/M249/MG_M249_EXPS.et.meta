@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{1D75DAC4D2CBC0C9}Prefabs/Weapons/MachineGuns/M249/MG_M249_Optic1.et"
+ Name "{1D75DAC4D2CBC0C9}Prefabs/Weapons/MachineGuns/M249/MG_M249_EXPS.et"
  Configurations {
   EntityTemplateResourceClass PC {
   }

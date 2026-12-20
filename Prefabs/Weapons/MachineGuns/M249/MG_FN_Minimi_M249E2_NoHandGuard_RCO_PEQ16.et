@@ -3,8 +3,8 @@ GenericEntity : "{6B352DE0F3689FD9}Prefabs/Weapons/MachineGuns/M249/MG_FN_Minimi
  components {
   WeaponComponent "{CFBAA4B706BA66E8}" {
    components {
-    AttachmentSlotComponent "{692C9AC81D189042}" {
-     AttachmentSlot InventoryStorageSlot RailRight {
+    AttachmentSlotComponent "{64F0DE83B7A133DC}" {
+     AttachmentSlot InventoryStorageSlot "{64F0DE83B3FD5AE7}" {
       Prefab "{0FFFB0BCE1A21A2E}Prefabs/Weapons/Attachments/Lasers/anpeq16/Laser_ANPEQ16.et"
      }
     }

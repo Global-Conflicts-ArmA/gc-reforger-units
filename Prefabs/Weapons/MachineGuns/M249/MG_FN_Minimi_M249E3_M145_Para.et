@@ -1,11 +1,11 @@
-GenericEntity : "{D17695658497EA22}Prefabs/Weapons/MachineGuns/M249/MG_FN_Minimi_M249E3_Para.et" {
+GenericEntity : "{C065B8A810411D66}Prefabs/Weapons/MachineGuns/M249/MG_M249_ELCAN.et" {
  ID "CFBAA4B725411E45"
  components {
   WeaponComponent "{CFBAA4B706BA66E8}" {
    components {
-    AttachmentSlotComponent "{692AE2BDD4328F95}" {
-     AttachmentSlot InventoryStorageSlot Optic {
-      Prefab "{D0E5099C896150BC}Prefabs/Weapons/Attachments/Optics/Optic_Elcan_C79/Pronto_Optic_Elcan_C79_BLK.et"
+    AttachmentSlotComponent "{64F0DE83B7A133DC}" {
+     AttachmentSlot InventoryStorageSlot "{64F0DE83B3FD5AE7}" {
+      Prefab ""
      }
     }
    }

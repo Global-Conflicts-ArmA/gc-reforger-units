@@ -2,7 +2,7 @@ SCR_ChimeraCharacter : "{89F7B786D21EC49C}Prefabs/Characters/Factions/BLUFOR/UK_
  ID "520EC961A090B1EE"
  components {
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
-   WeaponTemplate "{D17695658497EA22}Prefabs/Weapons/MachineGuns/M249/MG_FN_Minimi_M249E3_Para.et"
+   WeaponTemplate "{D074FC61809F92F5}Prefabs/Weapons/MachineGuns/M249/MG_Minimi.et"
   }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {

@@ -1,12 +1,16 @@
-GenericEntity : "{871FE2C3CE835EA8}Prefabs/Weapons/MachineGuns/M249/MG_FN_Minimi_M249E2.et" {
+GenericEntity : "{1D75DAC4D2CBC0C9}Prefabs/Weapons/MachineGuns/M249/MG_M249_EXPS.et" {
  ID "CFBAA4B725411E45"
  components {
   WeaponComponent "{CFBAA4B706BA66E8}" {
    components {
-    AttachmentSlotComponent "{692AE2BDD4328F95}" {
-     AttachmentSlot InventoryStorageSlot Optic {
-      Offset 0 0.0229 -0.1522
-      Prefab "{648E66F8FA240BA6}Prefabs/Weapons/Attachments/Optics/Collimators/Optic_AimpointCompM4s/Collim_AimpointCompM4s_BLK.et"
+    AttachmentSlotComponent "{64F0DE836B85937C}" {
+     AttachmentSlot InventoryStorageSlot "{64F0DE83909ACFFA}" {
+      Prefab "{4268B2077766E8C7}Prefabs/Weapons/Attachments/Optics/aimpoint_t1/Optic_t1_high.et"
+     }
+    }
+    AttachmentSlotComponent "{64F0DE83B7A133DC}" {
+     AttachmentSlot InventoryStorageSlot "{64F0DE83B3FD5AE7}" {
+      Prefab ""
      }
     }
    }
