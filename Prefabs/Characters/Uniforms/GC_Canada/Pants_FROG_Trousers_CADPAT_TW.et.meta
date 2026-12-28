@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6B7BFB7789E35739}Prefabs/Characters/Uniforms/GC_Canada/Pants_FROG_Trousers_CADPAT_TW.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

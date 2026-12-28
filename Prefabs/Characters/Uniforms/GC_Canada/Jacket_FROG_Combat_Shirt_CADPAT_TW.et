@@ -1,0 +1,42 @@
+GameEntity : "{1CF302A33F29FBEF}Prefabs/Characters/Uniforms/Jacket_FROG_Combat_Shirt.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Materials {
+    MaterialAssignClass "{6B14C025B70F0954}" {
+     SourceMaterial "01"
+     AssignedMaterial "{6B5CF4C70B872618}Assets/Characters/Uniforms/Jacket_FROG/Data/Cloth_Item_CADPAT_TW.emat"
+    }
+   }
+  }
+  SCR_ItemOutfitFactionComponent "{618AD7BA742C881B}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{61A8A841FFD3695A}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{61A8A841FF4AEFAF}" {
+      m_AffiliatedFactionKey "GC_CAF"
+     }
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#RHS-Uniform_FROG_Combat_Shirt_Name - CADPAT TW"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      PreviewModel "{6BABCD2A25035A91}Prefabs/Characters/Uniforms/GC_Canada/Jacket_FROG_Combat_Shirt_CADPAT_TW_wear.et"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{6B149CE276EFA03D}Assets/Characters/Uniforms/Jacket_FROG/Data/Jacket_FROG_CADPAT_TW.emat"
+   }
+   ItemMaterialsOverride {
+    "{6B5CF4C70B872618}Assets/Characters/Uniforms/Jacket_FROG/Data/Cloth_Item_CADPAT_TW.emat"
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+GenericEntity {
+ ID "6B8157AF48DE69F9"
+ components {
+  MeshObject "{6BA7C22A05B9AC0C}" {
+   Object "{F0A9D376E434C138}Assets/Characters/Pants/Pants_FROG/Pants_FROG.xob"
+   Materials {
+    MaterialAssignClass "{6B6F8B9597AD4734}" {
+     SourceMaterial "01"
+     AssignedMaterial "{6B24E80492B0D3A8}Assets/Characters/Uniforms/Pants_FROG/Data/Pants_FROG_CADPAT_TW.emat"
+    }
+   }
+  }
+ }
+}

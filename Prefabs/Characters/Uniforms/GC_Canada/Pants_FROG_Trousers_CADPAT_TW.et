@@ -1,0 +1,42 @@
+GameEntity : "{76D80043D6BFFB57}Prefabs/Characters/Uniforms/Pants_FROG_Trousers.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Materials {
+    MaterialAssignClass "{6BD076889F68AE04}" {
+     SourceMaterial "01"
+     AssignedMaterial "{6B5CF4C70B872618}Assets/Characters/Uniforms/Jacket_FROG/Data/Cloth_Item_CADPAT_TW.emat"
+    }
+   }
+  }
+  SCR_ItemOutfitFactionComponent "{618AD7B9978F2816}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{61A8A841E90BF8D6}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{61A8A841E893212E}" {
+      m_AffiliatedFactionKey "GC_CAF"
+     }
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#RHS-Uniform_FROG_Trousers_Name - CADPAT TW"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      PreviewModel "{6B9B682F2F4AE3C6}Prefabs/Characters/Uniforms/GC_Canada/Pants_FROG_Trousers_CADPAT_TW_wear.et"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{6B24E80492B0D3A8}Assets/Characters/Uniforms/Pants_FROG/Data/Pants_FROG_CADPAT_TW.emat"
+   }
+   ItemMaterialsOverride {
+    "{6B5CF4C70B872618}Assets/Characters/Uniforms/Jacket_FROG/Data/Cloth_Item_CADPAT_TW.emat"
+   }
+  }
+ }
+}

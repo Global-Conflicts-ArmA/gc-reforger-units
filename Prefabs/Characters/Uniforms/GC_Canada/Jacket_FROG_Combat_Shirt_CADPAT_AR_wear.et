@@ -1,0 +1,14 @@
+GenericEntity {
+ ID "6B2A5509B2BA795D"
+ components {
+  MeshObject "{6B4E33D773E3A48F}" {
+   Object "{018A51D2C0EA8E42}Assets/Characters/Jackets/Jacket_FROG/Jacket_FROG.xob"
+   Materials {
+    MaterialAssignClass "{6B85CCD1A87847FD}" {
+     SourceMaterial "01"
+     AssignedMaterial "{6BC6A11D96FBC4D6}Assets/Characters/Uniforms/Jacket_FROG/Data/Jacket_FROG_CADPAT_AR.emat"
+    }
+   }
+  }
+ }
+}

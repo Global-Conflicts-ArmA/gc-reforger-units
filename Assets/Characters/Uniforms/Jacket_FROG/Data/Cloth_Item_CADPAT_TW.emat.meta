@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6B5CF4C70B872618}Assets/Characters/Uniforms/Jacket_FROG/Data/Cloth_Item_CADPAT_TW.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6BB927D451E8152F}Assets/Characters/Uniforms/Pants_FROG/Data/Pants_FROG_CADPAT_AR.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}
