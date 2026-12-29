@@ -25,7 +25,7 @@ GenericEntity : "{F396524995F06BFA}Prefabs/Characters/Vests/Vest_SRU21P/Vest_SRU
     }
    }
    MaxCumulativeVolume 5000
-   MaxItemSize 15 15 15
+   MaxItemSize 14 14 14
    m_fMaxWeight 25
   }
   BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
