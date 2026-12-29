@@ -1,5 +1,15 @@
 SCR_ChimeraCharacter : "{8BEC67677F23304C}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/VKPO3_EMR/Character_RHS_VDV_VKPO3_CoyCO.et" {
  ID "520EC961A090B1EE"
  components {
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6458071DE4B103F2}" {
+     TargetStorage "Vest/Vest_TV115_Rifleman_FG.et/admin/Pouch_UP101_Admin_big_FG.et"
+     PrefabsToSpawn {
+      "{B343AB76B0725657}Prefabs/Items/Equipment/Radios/RU/Radio_R187P1_OLD.et"
+     }
+    }
+   }
+  }
  }
 }

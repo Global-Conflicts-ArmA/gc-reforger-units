@@ -96,6 +96,12 @@ SCR_ChimeraCharacter : "{7B2E27A574B79BCE}Prefabs/Characters/Factions/BLUFOR/RHS
       "{B1798B0F1258B765}Prefabs/Items/Equipment/Navigation/DAGR/DAGR.et"
      }
     }
+    ItemsInitConfigurationItem "{690CF72D8130242A}" {
+     TargetStorage "Vest/Vest_PCGen_II_filbe.et/radio/Pouch_152_Radio.et"
+     PrefabsToSpawn {
+      "{74A7333CED0643E9}Prefabs/Items/Equipment/Radios/US/Squad Radio/Radio_ANPRC152A_Squad.et"
+     }
+    }
    }
   }
  }

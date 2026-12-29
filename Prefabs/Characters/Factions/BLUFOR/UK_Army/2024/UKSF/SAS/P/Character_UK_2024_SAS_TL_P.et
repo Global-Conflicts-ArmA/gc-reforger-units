@@ -1,5 +1,15 @@
 SCR_ChimeraCharacter : "{C26BE730B9C8E6BF}Prefabs/Characters/Factions/BLUFOR/UK_Army/2024/UKSF/SAS/Character_UK_2024_SAS_TL.et" {
  ID "520EC961A090B1EE"
  components {
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{642BDF6D3FED7B20}" {
+     TargetStorage "Vest/Webbing_JayJays_Gen4_Rifleman_01.et/UtilPouch1/Pouch_JayJays_Gen4_Utility_01.et"
+     PrefabsToSpawn {
+      "{74A7333CED0643E9}Prefabs/Items/Equipment/Radios/US/Squad Radio/Radio_ANPRC152A_Squad.et"
+     }
+    }
+   }
+  }
  }
 }

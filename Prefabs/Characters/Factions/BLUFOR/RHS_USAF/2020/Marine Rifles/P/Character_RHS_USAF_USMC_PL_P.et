@@ -8,6 +8,12 @@ SCR_ChimeraCharacter : "{D67950161BE7FDD5}Prefabs/Characters/Factions/BLUFOR/RHS
       "{D69684663E89D6EA}Prefabs/Items/Equipment/Radios/US/Radio_ANPRC152A_OLD.et"
      }
     }
+    ItemsInitConfigurationItem "{6ABD43A3A1C96545}" {
+     TargetStorage "Pants/Pants_FROG_Trousers.et"
+     PrefabsToSpawn {
+      "{74A7333CED0643E9}Prefabs/Items/Equipment/Radios/US/Squad Radio/Radio_ANPRC152A_Squad.et"
+     }
+    }
    }
   }
  }

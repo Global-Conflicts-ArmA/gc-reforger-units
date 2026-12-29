@@ -6,5 +6,15 @@ SCR_ChimeraCharacter : "{E1CF84BB8F21BBB5}Prefabs/Characters/Factions/OPFOR/GC_S
     Name "Company Commander"
    }
   }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6D5DA4AD6A2205B7}" {
+     TargetStorage "Vest/Vest_AACPC_arsarmaHSGI_FG_1.et/GMR/Minimap_ArsArma_GMR_FG.et"
+     PrefabsToSpawn {
+      "{B343AB76B0725657}Prefabs/Items/Equipment/Radios/RU/Radio_R187P1_OLD.et"
+     }
+    }
+   }
+  }
  }
 }

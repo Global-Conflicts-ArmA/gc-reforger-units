@@ -1,5 +1,15 @@
 SCR_ChimeraCharacter : "{96BC236C0E598201}Prefabs/Characters/Factions/BLUFOR/US_Army/2003/Infantry (Woodland)/Character_US_2003_W_SL.et" {
  ID "520EC961A090B1EE"
  components {
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6F1D5BD3D3EE3743}" {
+     TargetStorage "Vest/Vest_MOLLE-Rig_rifleman_v4.et/Slot_R13/Pouch_MOLLE-MG_SAW_100rnd.et"
+     PrefabsToSpawn {
+      "{D69684663E89D6EA}Prefabs/Items/Equipment/Radios/US/Radio_ANPRC152A_OLD.et"
+     }
+    }
+   }
+  }
  }
 }

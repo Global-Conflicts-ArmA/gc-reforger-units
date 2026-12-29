@@ -64,6 +64,12 @@ SCR_ChimeraCharacter : "{4BE660F98BD0DFC9}Prefabs/Characters/Factions/OPFOR/RHS_
       "{B343AB76B0725657}Prefabs/Items/Equipment/Radios/RU/Radio_R187P1_OLD.et"
      }
     }
+    ItemsInitConfigurationItem "{625EA3AA9604F11C}" {
+     TargetStorage "ArmoredVest/Vest_6B5_Officer.et"
+     PrefabsToSpawn {
+      "{B343AB76B0725657}Prefabs/Items/Equipment/Radios/RU/Radio_R187P1_OLD.et"
+     }
+    }
    }
   }
  }

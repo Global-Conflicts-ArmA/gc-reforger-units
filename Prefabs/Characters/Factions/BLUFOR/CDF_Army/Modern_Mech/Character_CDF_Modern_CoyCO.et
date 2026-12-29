@@ -24,6 +24,9 @@ SCR_ChimeraCharacter : "{41CDB471E3B9A02F}Prefabs/Characters/Factions/BLUFOR/CDF
     ItemsInitConfigurationItem "{68F0C967F79D5CCB}" {
      TargetStorage "Jacket/ACU_jacket_MC.et"
     }
+    ItemsInitConfigurationItem "{630A37C95E45BF4E}" {
+     TargetStorage "Jacket/ACU_jacket_MC.et"
+    }
    }
   }
  }

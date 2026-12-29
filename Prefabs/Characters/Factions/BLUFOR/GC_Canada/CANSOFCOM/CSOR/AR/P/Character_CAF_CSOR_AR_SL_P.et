@@ -15,5 +15,15 @@ SCR_ChimeraCharacter : "{08B4DC8FA3AAEF97}Prefabs/Characters/Factions/BLUFOR/GC_
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
    WeaponTemplate "{EC5C256DEDBA9E5F}Prefabs/Weapons/Rifles/M4A1/GC_CAF_SF/CSOR/Rifle_M4A1_Long_NT4_ELCAN_CSOR.et"
   }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6E997DCF4A8E533F}" {
+     TargetStorage "Back/ZipOnPanel2.0_pack.et"
+     PrefabsToSpawn {
+      "{74A7333CED0643E9}Prefabs/Items/Equipment/Radios/US/Squad Radio/Radio_ANPRC152A_Squad.et"
+     }
+    }
+   }
+  }
  }
 }
