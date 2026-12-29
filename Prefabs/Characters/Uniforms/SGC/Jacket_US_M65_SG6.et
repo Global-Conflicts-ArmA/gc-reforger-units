@@ -1,0 +1,37 @@
+GameEntity : "{293F577C298061E3}Prefabs/Characters/Uniforms/Jacket_US_BDU_02.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Materials {
+    MaterialAssignClass "{6118D38C8D02D439}" {
+     SourceMaterial "Jacket_BDU_M81_item"
+     AssignedMaterial "{69AD6E60E85A82A6}Assets/Characters/Uniforms/Jacket_M65_SGC/Data/Jacket_M65_SGC_item.emat"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "M65 Field Jacket (SG-6)"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      PreviewModel "{6B2A2CDB0317492F}Prefabs/Characters/Uniforms/SGC/Jacket_US_M65_SG6_wear.et"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{6C60768CBE1F13E9}Assets/Characters/Uniforms/Jacket_M65_SGC/Data/Jacket_M65_SG6.emat"
+   }
+   ItemMaterialsOverride {
+    "{69AD6E60E85A82A6}Assets/Characters/Uniforms/Jacket_M65_SGC/Data/Jacket_M65_SGC_item.emat"
+   }
+   AreaTypeWhenModelChange {
+    LoadoutVestArea "{6D306B18C345C14D}" {
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+GenericEntity {
+ ID "6518F7ED7A9A5D04"
+ components {
+  MeshObject "{6EADAB6DF8066E37}" {
+   Object "{F3675A241847B157}Assets/Characters/Uniforms/Pants_BDU_M81/Pants_BDU_M81.xob"
+   Materials {
+    MaterialAssignClass "{63D66DAEF37005D2}" {
+     SourceMaterial "Pants_BDU_M81_tucked"
+     AssignedMaterial "{6D5A47BA2A3B6982}Assets/Characters/Uniforms/Pants_M65_SGC/Data/Pants_M65_SGC.emat"
+    }
+   }
+  }
+ }
+}

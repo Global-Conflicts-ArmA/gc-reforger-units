@@ -1,0 +1,14 @@
+GenericEntity {
+ ID "627BC2BD804066BD"
+ components {
+  MeshObject "{6265AF7550F4A57C}" {
+   Object "{6075675D15317A2D}Assets/Characters/Uniforms/Jacket_BDU_M81/Jacket_BDU_M81.xob"
+   Materials {
+    MaterialAssignClass "{6D7DF00A16C5F1B6}" {
+     SourceMaterial "Jacket_BDU_M81"
+     AssignedMaterial "{601B684A1343E08B}Assets/Characters/Uniforms/Jacket_M65_SGC/Data/Jacket_M65_SG7.emat"
+    }
+   }
+  }
+ }
+}

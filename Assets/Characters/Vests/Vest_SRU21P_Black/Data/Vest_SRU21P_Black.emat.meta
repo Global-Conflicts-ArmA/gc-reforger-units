@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6DAE055D6564BB2C}Assets/Characters/Vests/Vest_SRU21P_Black/Data/Vest_SRU21P_Black.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

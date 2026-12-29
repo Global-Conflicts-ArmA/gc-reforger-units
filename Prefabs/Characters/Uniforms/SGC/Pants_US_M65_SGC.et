@@ -1,0 +1,33 @@
+GameEntity : "{86BB79B9A2233780}Prefabs/Characters/Uniforms/Pants_US_M65.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Materials {
+    MaterialAssignClass "{61188389BE1428D7}" {
+     SourceMaterial "Pants_BDU_M81_tucked_item"
+     AssignedMaterial "{618AE85571969D0B}Assets/Characters/Uniforms/Pants_M65_SGC/Data/Pants_M65_SGC_item.emat"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "M65 Field Trousers (SGC)"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      PreviewModel "{6589961A0FC87C3A}Prefabs/Characters/Uniforms/SGC/Pants_US_M65_SGC_wear.et"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{6D5A47BA2A3B6982}Assets/Characters/Uniforms/Pants_M65_SGC/Data/Pants_M65_SGC.emat"
+   }
+   ItemMaterialsOverride {
+    "{618AE85571969D0B}Assets/Characters/Uniforms/Pants_M65_SGC/Data/Pants_M65_SGC_item.emat"
+   }
+  }
+ }
+}

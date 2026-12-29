@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{69AD6E60E85A82A6}Assets/Characters/Uniforms/Jacket_M65_SGC/Data/Jacket_M65_SGC_item.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

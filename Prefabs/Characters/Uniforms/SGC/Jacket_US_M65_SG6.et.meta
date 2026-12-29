@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6AF2A30A0CBCE6D5}Prefabs/Characters/Uniforms/SGC/Jacket_US_M65_SG6.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

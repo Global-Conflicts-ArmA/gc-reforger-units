@@ -1,0 +1,18 @@
+GenericEntity {
+ ID "67639C996DF19922"
+ components {
+  MeshObject "{65872877F77EEFBF}" {
+   Object "{A5EAA7D8471AD5A1}Assets/Characters/Vests/Vest_SRU21P/Vest_SRU21P_Inflated.xob"
+   Materials {
+    MaterialAssignClass "{63704D1E64344DA1}" {
+     SourceMaterial "Vest_SRU21P"
+     AssignedMaterial "{6DAE055D6564BB2C}Assets/Characters/Vests/Vest_SRU21P_Black/Data/Vest_SRU21P_Black.emat"
+    }
+    MaterialAssignClass "{60BB6E5C39C44415}" {
+     SourceMaterial "Vest_SRU21P_A"
+     AssignedMaterial "{6CD15248F161FEE0}Assets/Characters/Vests/Vest_SRU21P_Black/Data/Vest_SRU21P_Black_A.emat"
+    }
+   }
+  }
+ }
+}

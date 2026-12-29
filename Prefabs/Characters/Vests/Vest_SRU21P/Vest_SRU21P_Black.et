@@ -1,0 +1,41 @@
+GenericEntity : "{F396524995F06BFA}Prefabs/Characters/Vests/Vest_SRU21P/Vest_SRU21P.et" {
+ ID "50D8C49B3558F152"
+ components {
+  MeshObject "{5312D798A817A294}" {
+   Materials {
+    MaterialAssignClass "{63704D1E64344DA1}" {
+     SourceMaterial "Vest_SRU21P"
+     AssignedMaterial "{6DAE055D6564BB2C}Assets/Characters/Vests/Vest_SRU21P_Black/Data/Vest_SRU21P_Black.emat"
+    }
+    MaterialAssignClass "{60BB6E5C39C44415}" {
+     SourceMaterial "Vest_SRU21P_A"
+     AssignedMaterial "{6CD15248F161FEE0}Assets/Characters/Vests/Vest_SRU21P_Black/Data/Vest_SRU21P_Black_A.emat"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5B1AC60515A0AA99}" {
+   Attributes SCR_ItemAttributeCollection "{5B1AC60515A0AA9D}" {
+    ItemDisplayName UIInfo "{5B1AC60515A0AA9F}" {
+     Name "SRU-21/P Survival Vest (Black)"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{5B1AC60515A0AA83}" {
+      PreviewModel "{65B04548FE0811D8}Prefabs/Characters/Vests/Vest_SRU21P/Vest_SRU21P_Black_wear.et"
+     }
+    }
+   }
+   MaxCumulativeVolume 5000
+   MaxItemSize 15 15 15
+   m_fMaxWeight 25
+  }
+  BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
+   WornModel "{A5EAA7D8471AD5A1}Assets/Characters/Vests/Vest_SRU21P/Vest_SRU21P_Inflated.xob"
+   WornMaterialsOverride {
+    "{6DAE055D6564BB2C}Assets/Characters/Vests/Vest_SRU21P_Black/Data/Vest_SRU21P_Black.emat" "{6CD15248F161FEE0}Assets/Characters/Vests/Vest_SRU21P_Black/Data/Vest_SRU21P_Black_A.emat"
+   }
+   ItemMaterialsOverride {
+    "{6DAE055D6564BB2C}Assets/Characters/Vests/Vest_SRU21P_Black/Data/Vest_SRU21P_Black.emat" "{6CD15248F161FEE0}Assets/Characters/Vests/Vest_SRU21P_Black/Data/Vest_SRU21P_Black_A.emat"
+   }
+  }
+ }
+}
