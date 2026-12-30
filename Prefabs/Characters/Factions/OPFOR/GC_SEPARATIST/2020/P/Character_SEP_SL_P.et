@@ -1,5 +1,15 @@
 SCR_ChimeraCharacter : "{4C362B06571604F9}Prefabs/Characters/Factions/OPFOR/GC_SEPARATIST/Character_GC_SEPARATIST_SL.et" {
  ID "520EC961A090B1EE"
  components {
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{654403FF550CD1E7}" {
+     TargetStorage "Vest/Vest_AACPC_arsarmaHSGI_FG_1.et/GMR/Minimap_ArsArma_GMR_FG.et"
+     PrefabsToSpawn {
+      "{B343AB76B0725657}Prefabs/Items/Equipment/Radios/RU/Radio_R187P1_OLD.et"
+     }
+    }
+   }
+  }
  }
 }

@@ -86,6 +86,12 @@ SCR_ChimeraCharacter : "{FF3F14A601D59541}Prefabs/Characters/Factions/INDFOR/RHS
       "{D69684663E89D6EA}Prefabs/Items/Equipment/Radios/US/Radio_ANPRC152A_OLD.et"
      }
     }
+    ItemsInitConfigurationItem "{6BC37A507CDD5CA6}" {
+     TargetStorage "Jacket/Jacket_Crye_Combat_Shirt_Black.et"
+     PrefabsToSpawn {
+      "{74A7333CED0643E9}Prefabs/Items/Equipment/Radios/US/Squad Radio/Radio_ANPRC152A_Squad.et"
+     }
+    }
    }
   }
   SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {

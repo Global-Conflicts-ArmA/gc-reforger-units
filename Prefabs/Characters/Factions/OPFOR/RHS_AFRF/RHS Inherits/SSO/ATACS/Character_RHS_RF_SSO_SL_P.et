@@ -68,6 +68,12 @@ SCR_ChimeraCharacter : "{4273B2462497E66C}Prefabs/Characters/Factions/OPFOR/RHS_
       "{B7BA7694F821F556}Prefabs/Items/Equipment/Nightvision/PVS14/NVG_PVS14Dual.et"
      }
     }
+    ItemsInitConfigurationItem "{605FCEF51B6A9305}" {
+     TargetStorage "Vest/Vest_TV102_rifleman_FG_3.et/drop/Pouch_UP113_DropPouch_MC.et"
+     PrefabsToSpawn {
+      "{B343AB76B0725657}Prefabs/Items/Equipment/Radios/RU/Radio_R187P1_OLD.et"
+     }
+    }
    }
   }
  }

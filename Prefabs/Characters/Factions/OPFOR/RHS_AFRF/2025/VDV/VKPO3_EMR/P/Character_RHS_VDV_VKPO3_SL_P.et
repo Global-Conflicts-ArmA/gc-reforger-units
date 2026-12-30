@@ -4,5 +4,15 @@ SCR_ChimeraCharacter : "{95A1F97572D8C9DA}Prefabs/Characters/Factions/OPFOR/RHS_
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
    WeaponTemplate "{3DBB4247B22DF129}Prefabs/Weapons/Rifles/AK200/variants/Rifle_AK200_B9M_1P90.et"
   }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6E7D53A712A65125}" {
+     TargetStorage "Vest/Vest_TV119_mp105_fg_belt.et/radio/Pouch_UP111_radioClosed_FG.et"
+     PrefabsToSpawn {
+      "{B343AB76B0725657}Prefabs/Items/Equipment/Radios/RU/Radio_R187P1_OLD.et"
+     }
+    }
+   }
+  }
  }
 }
