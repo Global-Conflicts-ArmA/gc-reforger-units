@@ -1,10 +1,9 @@
-GenericEntity {
- ID "6BDB6872AC6643AD"
+GenericEntity : "{39CB1C33C19BB756}Prefabs/Characters/Uniforms/Jacket_FROG_Combat_Shirt_Arid_wear.et" {
+ ID "5DEE383AE749CE95"
  components {
-  MeshObject "{6B055A6C36404894}" {
-   Object "{018A51D2C0EA8E42}Assets/Characters/Jackets/Jacket_FROG/Jacket_FROG.xob"
+  MeshObject "{5DEE383AE749CE9C}" {
    Materials {
-    MaterialAssignClass "{6B16793746AECF25}" {
+    MaterialAssignClass "{68C4D9C40E220485}" {
      SourceMaterial "01"
      AssignedMaterial "{6B2FCDD591EFA10E}Assets/Characters/Uniforms/Jacket_FROG/Data/Jacket_FROG_CADPAT_MT.emat"
     }

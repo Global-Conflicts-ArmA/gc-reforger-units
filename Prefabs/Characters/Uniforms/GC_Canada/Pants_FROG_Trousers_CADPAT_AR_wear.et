@@ -1,10 +1,9 @@
-GenericEntity {
- ID "6B142908ECCEE94A"
+GenericEntity : "{F1FD8C95CE606C2B}Prefabs/Characters/Uniforms/Pants_FROG_Trousers_wear.et" {
+ ID "65526212FC9D24E3"
  components {
-  MeshObject "{6B81B3D5D05BF5EB}" {
-   Object "{F0A9D376E434C138}Assets/Characters/Pants/Pants_FROG/Pants_FROG.xob"
+  MeshObject "{65526212FC9D24E5}" {
    Materials {
-    MaterialAssignClass "{6B8BE022CAA36E50}" {
+    MaterialAssignClass "{65526212FB117DA3}" {
      SourceMaterial "01"
      AssignedMaterial "{6BB927D451E8152F}Assets/Characters/Uniforms/Pants_FROG/Data/Pants_FROG_CADPAT_AR.emat"
     }
